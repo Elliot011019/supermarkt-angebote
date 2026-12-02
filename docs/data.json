@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T11:29:22+00:00",
+ "generated": "2026-12-02T17:59:08+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -1144,33 +1144,6 @@
    "to": "2026-12-05T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/25925022/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 25924117,
-   "store": "EDEKA",
-   "name": "Hähnchenbrustfilet",
-   "brand": "Vinzenzmurr",
-   "desc": "zart und saftig, natur 100 g",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 12.9,
-   "unit": "kg",
-   "from": "2026-11-30T23:00:00Z",
-   "to": "2026-12-01T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/25924117/images/default/0/medium.jpg",
    "cats": [
     "鸡肉"
    ],
@@ -4038,33 +4011,6 @@
     "kcal": 166,
     "pPct": 46,
     "grade": "B"
-   }
-  },
-  {
-   "id": 25955547,
-   "store": "REWE",
-   "name": "Hähnchenbrustfilet",
-   "brand": "Vinzenzmurr",
-   "desc": "zart und saftig, natur 100 g",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 12.9,
-   "unit": "kg",
-   "from": "2026-11-30T23:00:00Z",
-   "to": "2026-12-01T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/25955547/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
    }
   },
   {
