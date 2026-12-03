@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:59:08+00:00",
+ "generated": "2026-12-03T02:46:49+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -966,7 +966,7 @@
    }
   },
   {
-   "id": 25926232,
+   "id": 25920422,
    "store": "EDEKA",
    "name": "Gurken",
    "brand": "Gut & Günstig",
@@ -978,7 +978,7 @@
    "from": "2026-11-29T23:00:00Z",
    "to": "2026-12-05T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/25926232/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/25920422/images/default/0/medium.jpg",
    "cats": [
     "蔬菜"
    ],
@@ -4448,11 +4448,11 @@
    }
   },
   {
-   "id": 25958472,
+   "id": 25955452,
    "store": "REWE",
    "name": "Rinder-Gourmetbraten",
    "brand": "Hofgut Schwaige",
-   "desc": "o. Rouladen vom Rind extra zart gereift 100 g",
+   "desc": "oder -Rouladen aus dem Qualitätsfleisch, extra zart gereift 100 g",
    "price": 2.59,
    "oldPrice": null,
    "refPrice": 25.9,
@@ -4460,7 +4460,7 @@
    "from": "2026-11-29T23:00:00Z",
    "to": "2026-12-05T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/25958472/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/25955452/images/default/0/medium.jpg",
    "cats": [
     "牛肉"
    ],
@@ -4475,11 +4475,11 @@
    }
   },
   {
-   "id": 25958412,
+   "id": 25955572,
    "store": "REWE",
    "name": "Rinder-Gourmetsteak",
    "brand": "Hofgut Schwaige",
-   "desc": "extra zart gereift 100 g",
+   "desc": "aus dem Qualitätsfleisch, extra zart gereift 100 g",
    "price": 2.89,
    "oldPrice": null,
    "refPrice": 28.9,
@@ -4487,7 +4487,7 @@
    "from": "2026-11-29T23:00:00Z",
    "to": "2026-12-05T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/25958412/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/25955572/images/default/0/medium.jpg",
    "cats": [
     "牛肉"
    ],
