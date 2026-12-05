@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:07:13+00:00",
+ "generated": "2026-12-05T04:02:18+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -150,6 +150,34 @@
    }
   },
   {
+   "id": 26064233,
+   "store": "ALDI SÜD",
+   "name": "Clementinen",
+   "brand": "",
+   "desc": "Ursprung: Spanien; Klasse: II; 2-kg-Netz",
+   "price": 2.79,
+   "oldPrice": 3.33,
+   "refPrice": 1.4,
+   "unit": "kg",
+   "from": "2026-12-06T23:00:00Z",
+   "to": "2026-12-12T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26064233/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橘子 / 克莱门氏小柑橘",
+    "kcal": 47,
+    "sugar": 9.2,
+    "fiber": 1.7,
+    "vitc": 49,
+    "score": 6,
+    "grade": "C"
+   }
+  },
+  {
    "id": 25969937,
    "store": "ALDI SÜD",
    "name": "Fischfrikadellen",
@@ -174,6 +202,34 @@
     "kcal": 117,
     "pPct": 62,
     "grade": "A"
+   }
+  },
+  {
+   "id": 26064288,
+   "store": "ALDI SÜD",
+   "name": "Gurke",
+   "brand": "",
+   "desc": "Ursprung: Spanien/ Marokko/Griechenland; Klasse: I; Stück",
+   "price": 0.75,
+   "oldPrice": null,
+   "refPrice": 0.75,
+   "unit": "Stk",
+   "from": "2026-12-06T23:00:00Z",
+   "to": "2026-12-12T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26064288/images/default/0/medium.jpg",
+   "cats": [
+    "蔬菜"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "黄瓜",
+    "kcal": 15,
+    "sugar": 1.7,
+    "fiber": 0.5,
+    "vitc": 2.8,
+    "score": 7,
+    "grade": "B"
    }
   },
   {
@@ -1839,19 +1895,19 @@
    }
   },
   {
-   "id": 26038113,
+   "id": 25977882,
    "store": "Kaufland",
    "name": "Fischstäbchen",
    "brand": "Iglo",
-   "desc": "HINWEIS: MIT KAUFLAND CARD XTRA 2.49 € versch. Sorten, tiefgefroren je 360 - 450-g-Packg",
+   "desc": "HINWEIS: MIT KAUFLAND CARD XTRA 2.49€ versch. Sorten, tiefgefroren je 360 - 450-g-Packg.",
    "price": 2.69,
    "oldPrice": null,
-   "refPrice": 7.47,
+   "refPrice": 5.98,
    "unit": "kg",
    "from": "2026-12-03T23:00:00Z",
-   "to": "2026-12-05T22:59:59Z",
+   "to": "2026-12-05T18:00:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26038113/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/25977882/images/default/0/medium.jpg",
    "cats": [
     "鱼肉"
    ],
@@ -2082,19 +2138,19 @@
    }
   },
   {
-   "id": 26038123,
+   "id": 25978127,
    "store": "Kaufland",
    "name": "Hähnchen-Schenkel XXL",
    "brand": "K-Purland",
-   "desc": "mit Rückenstück, natur, HKL A, gekühlt je 2-kg-Großpackg.",
+   "desc": "natur, HKL A, gekühlt je 2-kg-Großpackg.",
    "price": 6.49,
    "oldPrice": null,
    "refPrice": 3.25,
    "unit": "kg",
    "from": "2026-12-03T23:00:00Z",
-   "to": "2026-12-05T22:59:59Z",
+   "to": "2026-12-05T18:00:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26038123/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/25978127/images/default/0/medium.jpg",
    "cats": [
     "鸡肉"
    ],
