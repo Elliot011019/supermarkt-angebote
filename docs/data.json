@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:31:40+00:00",
+ "generated": "2026-12-17T02:58:03+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -447,7 +447,7 @@
   {
    "id": 26171728,
    "store": "ALDI SÜD",
-   "name": "Lammkarree",
+   "name": "Lammkarree In Kräutermarinade",
    "brand": "Gourmet Finest Cuisine",
    "desc": "In Kräutermarinade; versch. Gewichte, z. B. 499 g",
    "price": 17.49,
@@ -503,10 +503,10 @@
    "store": "ALDI SÜD",
    "name": "Orangen",
    "brand": "",
-   "desc": "Ursprung: Spanien; Klasse: I; 2-kg-Netz;",
-   "price": 1.99,
-   "oldPrice": null,
-   "refPrice": 0.99,
+   "desc": "Ursprung: Spanien; Klasse: I; 2-kg-Netz",
+   "price": 1.88,
+   "oldPrice": 2.49,
+   "refPrice": 0.94,
    "unit": "kg",
    "from": "2026-12-13T23:00:00Z",
    "to": "2026-12-19T22:59:59Z",
@@ -1509,19 +1509,19 @@
    }
   },
   {
-   "id": 26112723,
+   "id": 26118188,
    "store": "EDEKA",
    "name": "Ristorante Pizza",
    "brand": "Dr. Oetker",
-   "desc": "oder Bistro Flammkuchen  gefroren  je 265-390g Packung",
+   "desc": "oder Bistro Flammkuchen gefroren je 265–390g Packung",
    "price": 1.79,
-   "oldPrice": null,
-   "refPrice": 4.59,
+   "oldPrice": 3.49,
+   "refPrice": 6.75,
    "unit": "kg",
    "from": "2026-12-13T23:00:00Z",
    "to": "2026-12-19T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26112723/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118188/images/default/0/medium.jpg",
    "cats": [
     "披萨"
    ],
@@ -3773,7 +3773,7 @@
   {
    "id": 26160003,
    "store": "Lidl",
-   "name": "Sahneheringsfilets",
+   "name": "Sahne-Heringsfilets XXL",
    "brand": "Nadler",
    "desc": "Versch. Sorten. Gekühlt. Je 500 g",
    "price": 2.79,
