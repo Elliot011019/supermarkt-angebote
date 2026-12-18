@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:58:03+00:00",
+ "generated": "2026-12-18T01:54:58+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -234,9 +234,9 @@
    "name": "Hähnchen-Brustfilets",
    "brand": "Meine Metzgerei",
    "desc": "600-g-Packung",
-   "price": 5.19,
+   "price": 4.99,
    "oldPrice": 6.79,
-   "refPrice": 8.65,
+   "refPrice": 8.32,
    "unit": "kg",
    "from": "2026-12-20T23:00:00Z",
    "to": "2026-12-24T22:59:59Z",
