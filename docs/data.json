@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T01:54:58+00:00",
+ "generated": "2026-12-19T01:50:57+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -121,6 +121,116 @@
    }
   },
   {
+   "id": 26274283,
+   "store": "ALDI SÜD",
+   "name": "Bio-Dinkel-Steinofenpizza Margherita",
+   "brand": "Nur Nur Natur",
+   "desc": "Versch. Sorten; je 315-, 335- bzw. 360-g-Packung",
+   "price": 2.99,
+   "oldPrice": null,
+   "refPrice": 9.49,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26274283/images/default/0/medium.jpg",
+   "cats": [
+    "披萨"
+   ],
+   "nut": {
+    "label": "玛格丽特披萨",
+    "p": 10,
+    "f": 9,
+    "c": 30,
+    "kcal": 241,
+    "pPct": 17,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26272298,
+   "store": "ALDI SÜD",
+   "name": "Brokkoli",
+   "brand": "",
+   "desc": "Ursprung: Spanien/ Italien; Klasse: I; 500-g-Packung",
+   "price": 0.99,
+   "oldPrice": null,
+   "refPrice": 1.98,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26272298/images/default/0/medium.jpg",
+   "cats": [
+    "蔬菜"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "西兰花",
+    "kcal": 34,
+    "sugar": 1.7,
+    "fiber": 2.6,
+    "vitc": 89,
+    "score": 11,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26272303,
+   "store": "ALDI SÜD",
+   "name": "Champignons",
+   "brand": "",
+   "desc": "braun Ursprung: siehe Etikett; Klasse: I; 400-g Schale",
+   "price": 1.89,
+   "oldPrice": 2.19,
+   "refPrice": 4.72,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26272303/images/default/0/medium.jpg",
+   "cats": [
+    "蔬菜"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "蘑菇",
+    "kcal": 22,
+    "sugar": 2.0,
+    "fiber": 1.0,
+    "vitc": 2,
+    "score": 7,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26271543,
+   "store": "ALDI SÜD",
+   "name": "Cremig & Quarkig",
+   "brand": "Weihenstephan",
+   "desc": "Versch. Sorten; je 500-g-Becher",
+   "price": 1.69,
+   "oldPrice": null,
+   "refPrice": 3.38,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26271543/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "调味夸克 / 夸克甜品（含糖）",
+    "p": 7,
+    "f": 3.5,
+    "c": 13,
+    "kcal": 112,
+    "pPct": 25,
+    "grade": "D"
+   }
+  },
+  {
    "id": 26170078,
    "store": "ALDI SÜD",
    "name": "Feinfisch Trio",
@@ -145,6 +255,144 @@
     "kcal": 117,
     "pPct": 62,
     "grade": "A"
+   }
+  },
+  {
+   "id": 26273483,
+   "store": "ALDI SÜD",
+   "name": "Filled Proteinriegel",
+   "brand": "Aldi Sports",
+   "desc": "ab 1.29, Versch. Sorten, z. B. High Protein Soft Riegel Raspberry-Matcha; 45-g-Riegel",
+   "price": 1.29,
+   "oldPrice": null,
+   "refPrice": 28.67,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26273483/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "蛋白棒",
+    "p": 33,
+    "f": 14,
+    "c": 33,
+    "kcal": 390,
+    "pPct": 34,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26272418,
+   "store": "ALDI SÜD",
+   "name": "Gurke",
+   "brand": "",
+   "desc": "Ursprung: Spanien/ Marokko/Griechenland; Klasse: I; Stück",
+   "price": 0.66,
+   "oldPrice": null,
+   "refPrice": 0.66,
+   "unit": "Stk",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26272418/images/default/0/medium.jpg",
+   "cats": [
+    "蔬菜"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "黄瓜",
+    "kcal": 15,
+    "sugar": 1.7,
+    "fiber": 0.5,
+    "vitc": 2.8,
+    "score": 7,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26273858,
+   "store": "ALDI SÜD",
+   "name": "Gurkentopf",
+   "brand": "Alpenschmaus",
+   "desc": "1,55-kg-Glas; ATG 850 g",
+   "price": 2.19,
+   "oldPrice": null,
+   "refPrice": 2.58,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26273858/images/default/0/medium.jpg",
+   "cats": [
+    "蔬菜"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "黄瓜",
+    "kcal": 15,
+    "sugar": 1.7,
+    "fiber": 0.5,
+    "vitc": 2.8,
+    "score": 7,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26273453,
+   "store": "ALDI SÜD",
+   "name": "High Protein Iced Matcha",
+   "brand": "Aldi Sports",
+   "desc": "Details im Prospekt",
+   "price": 11.95,
+   "oldPrice": null,
+   "refPrice": 47.8,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26273453/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "蛋白冰淇淋",
+    "p": 8,
+    "f": 3,
+    "c": 12,
+    "kcal": 107,
+    "pPct": 30,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26271988,
+   "store": "ALDI SÜD",
+   "name": "High Protein Pizza",
+   "brand": "Pizz'AH",
+   "desc": "Versch. Sorten; je 380- bzw. 400-g-Packung",
+   "price": 3.99,
+   "oldPrice": null,
+   "refPrice": 10.5,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26271988/images/default/0/medium.jpg",
+   "cats": [
+    "披萨",
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "冷冻披萨（一般）",
+    "p": 10,
+    "f": 11,
+    "c": 28,
+    "kcal": 251,
+    "pPct": 16,
+    "grade": "E"
    }
   },
   {
@@ -188,6 +436,33 @@
    "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26069568/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡肉（一般）",
+    "p": 19,
+    "f": 10,
+    "c": 0,
+    "kcal": 166,
+    "pPct": 46,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26271633,
+   "store": "ALDI SÜD",
+   "name": "Hähnchen Raclette Platte",
+   "brand": "Meine Metzgerei",
+   "desc": "400-g-Packung",
+   "price": 3.79,
+   "oldPrice": null,
+   "refPrice": 9.47,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26271633/images/default/0/medium.jpg",
    "cats": [
     "鸡肉"
    ],
@@ -256,6 +531,87 @@
    }
   },
   {
+   "id": 26272033,
+   "store": "ALDI SÜD",
+   "name": "Hähnchen-Flügel XXL",
+   "brand": "Meine Metzgerei",
+   "desc": "Gewürzt oder Natur; je 1,1-kg-Packung",
+   "price": 4.69,
+   "oldPrice": 5.49,
+   "refPrice": 4.26,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26272033/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡翅",
+    "p": 18,
+    "f": 15,
+    "c": 0,
+    "kcal": 207,
+    "pPct": 35,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26271858,
+   "store": "ALDI SÜD",
+   "name": "Hähnchen-Geschnetzeltes",
+   "brand": "Meine Metzgerei",
+   "desc": "400-g-Packung",
+   "price": 3.79,
+   "oldPrice": 4.99,
+   "refPrice": 9.47,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26271858/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26274018,
+   "store": "ALDI SÜD",
+   "name": "Hähnchen-Geschnetzeltes XXL",
+   "brand": "Meine Metzgerei",
+   "desc": "1-kg-Packung",
+   "price": 8.69,
+   "oldPrice": null,
+   "refPrice": 8.69,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26274018/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
    "id": 26065118,
    "store": "ALDI SÜD",
    "name": "Hähnchen-Innenfilets",
@@ -307,6 +663,60 @@
     "kcal": 171,
     "pPct": 42,
     "grade": "C"
+   }
+  },
+  {
+   "id": 26272053,
+   "store": "ALDI SÜD",
+   "name": "Hähnchen-Schnitten Cordon-Bleu-Art",
+   "brand": "Meine Metzgerei",
+   "desc": "Flüssig gewürzt; paniert; 750-g-Packung",
+   "price": 5.79,
+   "oldPrice": null,
+   "refPrice": 7.72,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26272053/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "裹粉鸡排 / 炸鸡块",
+    "p": 14,
+    "f": 12,
+    "c": 14,
+    "kcal": 220,
+    "pPct": 25,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26271898,
+   "store": "ALDI SÜD",
+   "name": "Irisches Rinderbäckchen",
+   "brand": "Gourmet Finest Cuisine",
+   "desc": "Sous-vide gegart; in Rotweinsauce; flüssig gewürzt; 420-g-Packung",
+   "price": 5.79,
+   "oldPrice": 6.99,
+   "refPrice": 13.79,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26271898/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉（一般）",
+    "p": 20,
+    "f": 10,
+    "c": 0,
+    "kcal": 170,
+    "pPct": 47,
+    "grade": "B"
    }
   },
   {
@@ -499,6 +909,61 @@
    }
   },
   {
+   "id": 26273468,
+   "store": "ALDI SÜD",
+   "name": "Layered Protein Riegel",
+   "brand": "Aldi Sports",
+   "desc": "Versch. Sorten; je 250-g-Packung",
+   "price": 5.99,
+   "oldPrice": null,
+   "refPrice": 23.96,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26273468/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "蛋白棒",
+    "p": 33,
+    "f": 14,
+    "c": 33,
+    "kcal": 390,
+    "pPct": 34,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26272383,
+   "store": "ALDI SÜD",
+   "name": "Mandarinen",
+   "brand": "",
+   "desc": "Ursprung: siehe Etikett; Klasse: I; 1-kg-Netz",
+   "price": 1.59,
+   "oldPrice": null,
+   "refPrice": 1.59,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26272383/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橘子 / 克莱门氏小柑橘",
+    "kcal": 47,
+    "sugar": 9.2,
+    "fiber": 1.7,
+    "vitc": 49,
+    "score": 6,
+    "grade": "C"
+   }
+  },
+  {
    "id": 26213218,
    "store": "ALDI SÜD",
    "name": "Orangen",
@@ -524,6 +989,88 @@
     "vitc": 53,
     "score": 8,
     "grade": "B"
+   }
+  },
+  {
+   "id": 26271383,
+   "store": "ALDI SÜD",
+   "name": "Orangen-Nektar",
+   "brand": "rio d'oro",
+   "desc": "1,5-l-Flasche; zzgl. Pfand 0.25, Auch als 6er-Pack erhältlich",
+   "price": 1.19,
+   "oldPrice": 1.39,
+   "refPrice": 0.79,
+   "unit": "l",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26271383/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橙子",
+    "kcal": 47,
+    "sugar": 9.4,
+    "fiber": 2.2,
+    "vitc": 53,
+    "score": 8,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26273443,
+   "store": "ALDI SÜD",
+   "name": "Protein­ pulver High Protein",
+   "brand": "Aldi Sports",
+   "desc": "Versch. Sorten; je 65-g-Packung",
+   "price": 1.89,
+   "oldPrice": null,
+   "refPrice": 29.08,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26273443/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "蛋白粉",
+    "p": 75,
+    "f": 6,
+    "c": 8,
+    "kcal": 386,
+    "pPct": 78,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26271903,
+   "store": "ALDI SÜD",
+   "name": "Rinder Entrecôte-Braten",
+   "brand": "Meine Metzgerei",
+   "desc": "flüssig gewürzt; versch. Gewichte z. B. 1000 g",
+   "price": 17.99,
+   "oldPrice": null,
+   "refPrice": 17.99,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26271903/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "后腿瘦肉（炖 / 卷 / 丁）",
+    "p": 21,
+    "f": 4,
+    "c": 0,
+    "kcal": 120,
+    "pPct": 70,
+    "grade": "A"
    }
   },
   {
@@ -581,6 +1128,87 @@
    }
   },
   {
+   "id": 26273998,
+   "store": "ALDI SÜD",
+   "name": "Rinder-Hackfleisch XXL",
+   "brand": "Meine Metzgerei",
+   "desc": "Vom Schwein; 1-kg-Packung",
+   "price": 3.49,
+   "oldPrice": null,
+   "refPrice": 3.49,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26273998/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉馅",
+    "p": 20,
+    "f": 15,
+    "c": 0,
+    "kcal": 215,
+    "pPct": 37,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26274008,
+   "store": "ALDI SÜD",
+   "name": "Rinder-Minutensteaks XXL",
+   "brand": "Meine Metzgerei",
+   "desc": "Vom Rind; flüssig gewürzt; 800-g-Packung",
+   "price": 11.99,
+   "oldPrice": null,
+   "refPrice": 14.99,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26274008/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉（一般）",
+    "p": 20,
+    "f": 10,
+    "c": 0,
+    "kcal": 170,
+    "pPct": 47,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26271908,
+   "store": "ALDI SÜD",
+   "name": "Rinder-Rouladen",
+   "brand": "Meine Metzgerei",
+   "desc": "versch. Gewichte, z. B. 515 g",
+   "price": 7.99,
+   "oldPrice": 9.78,
+   "refPrice": 15.51,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26271908/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "后腿瘦肉（炖 / 卷 / 丁）",
+    "p": 21,
+    "f": 4,
+    "c": 0,
+    "kcal": 120,
+    "pPct": 70,
+    "grade": "A"
+   }
+  },
+  {
    "id": 26066308,
    "store": "ALDI SÜD",
    "name": "Rinder-Rouladen XXL",
@@ -605,6 +1233,33 @@
     "kcal": 120,
     "pPct": 70,
     "grade": "A"
+   }
+  },
+  {
+   "id": 26272083,
+   "store": "ALDI SÜD",
+   "name": "Rinderhackfleisch XXL",
+   "brand": "Meine Metzgerei",
+   "desc": "1-kg-Packung",
+   "price": 8.99,
+   "oldPrice": null,
+   "refPrice": 8.99,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26272083/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉馅",
+    "p": 20,
+    "f": 15,
+    "c": 0,
+    "kcal": 215,
+    "pPct": 37,
+    "grade": "C"
    }
   },
   {
