@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T06:32:41+00:00",
+ "generated": "2026-12-20T01:38:22+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -66,60 +66,6 @@
   }
  ],
  "offers": [
-  {
-   "id": 26066448,
-   "store": "ALDI SÜD",
-   "name": "Backfisch Stäbchen XXL",
-   "brand": "Golden Seafood",
-   "desc": "oder Fischstäbchen 100 % Filet; je 30 Stück, je 810- bzw. 900-g-Packung",
-   "price": 4.99,
-   "oldPrice": null,
-   "refPrice": 5.54,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066448/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "裹粉鱼 / 炸鱼柳",
-    "p": 12,
-    "f": 9,
-    "c": 18,
-    "kcal": 201,
-    "pPct": 24,
-    "grade": "E"
-   }
-  },
-  {
-   "id": 26066463,
-   "store": "ALDI SÜD",
-   "name": "Backfisch XXL",
-   "brand": "Golden Seafood",
-   "desc": "In Panade; 560-g-Packung",
-   "price": 4.99,
-   "oldPrice": null,
-   "refPrice": 8.91,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066463/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "裹粉鱼 / 炸鱼柳",
-    "p": 12,
-    "f": 9,
-    "c": 18,
-    "kcal": 201,
-    "pPct": 24,
-    "grade": "E"
-   }
-  },
   {
    "id": 26274283,
    "store": "ALDI SÜD",
@@ -396,33 +342,6 @@
    }
   },
   {
-   "id": 26066313,
-   "store": "ALDI SÜD",
-   "name": "Hähnchen Brustfiletteilstücke XXL",
-   "brand": "Meine Metzgerei",
-   "desc": "1,5-kg-Packung",
-   "price": 11.99,
-   "oldPrice": null,
-   "refPrice": 7.99,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066313/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
    "id": 26069568,
    "store": "ALDI SÜD",
    "name": "Hähnchen Raclette Platte",
@@ -474,33 +393,6 @@
     "kcal": 166,
     "pPct": 46,
     "grade": "B"
-   }
-  },
-  {
-   "id": 26065238,
-   "store": "ALDI SÜD",
-   "name": "Hähnchen-Brustfilet Teilstück XXL",
-   "brand": "Meine Metzgerei",
-   "desc": "800-g-Packung",
-   "price": 8.29,
-   "oldPrice": 9.49,
-   "refPrice": 10.36,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26065238/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
    }
   },
   {
@@ -612,60 +504,6 @@
    }
   },
   {
-   "id": 26065118,
-   "store": "ALDI SÜD",
-   "name": "Hähnchen-Innenfilets",
-   "brand": "Meine Metzgerei",
-   "desc": "400-g-Packung",
-   "price": 3.59,
-   "oldPrice": 4.99,
-   "refPrice": 8.97,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26065118/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26066303,
-   "store": "ALDI SÜD",
-   "name": "Hähnchen-Schenkel XXL",
-   "brand": "Meine Metzgerei",
-   "desc": "2-kg-Packung",
-   "price": 6.79,
-   "oldPrice": 8.49,
-   "refPrice": 3.4,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066303/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡腿（带皮）",
-    "p": 18,
-    "f": 11,
-    "c": 0,
-    "kcal": 171,
-    "pPct": 42,
-    "grade": "C"
-   }
-  },
-  {
    "id": 26272053,
    "store": "ALDI SÜD",
    "name": "Hähnchen-Schnitten Cordon-Bleu-Art",
@@ -774,60 +612,6 @@
    }
   },
   {
-   "id": 26066073,
-   "store": "ALDI SÜD",
-   "name": "Kasseler-Lachs",
-   "brand": "Meine Metzgerei",
-   "desc": "Vom Schwein; versch. Gewichte, z. B. 512 g",
-   "price": 3.99,
-   "oldPrice": 4.86,
-   "refPrice": 7.79,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066073/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26066398,
-   "store": "ALDI SÜD",
-   "name": "Lachsfilet-Portionen XXL",
-   "brand": "Golden Seafood",
-   "desc": "Mit Haut; 4 x 125 g = 500-g-Packung",
-   "price": 7.49,
-   "oldPrice": null,
-   "refPrice": 14.98,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066398/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
    "id": 26171243,
    "store": "ALDI SÜD",
    "name": "Lachsfiletportionen XXL",
@@ -879,33 +663,6 @@
     "kcal": 248,
     "pPct": 27,
     "grade": "E"
-   }
-  },
-  {
-   "id": 26066293,
-   "store": "ALDI SÜD",
-   "name": "Lamm­-Medaillons XXL",
-   "brand": "Meine Metzgerei",
-   "desc": "In Kräutermarinade; versch. Gewichte, z. B. 499 g",
-   "price": 9.99,
-   "oldPrice": null,
-   "refPrice": 20.02,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066293/images/default/0/medium.jpg",
-   "cats": [
-    "羊肉"
-   ],
-   "nut": {
-    "label": "羊肉（一般）",
-    "p": 18,
-    "f": 15,
-    "c": 0,
-    "kcal": 207,
-    "pPct": 35,
-    "grade": "C"
    }
   },
   {
@@ -961,34 +718,6 @@
     "vitc": 49,
     "score": 6,
     "grade": "C"
-   }
-  },
-  {
-   "id": 26213218,
-   "store": "ALDI SÜD",
-   "name": "Orangen",
-   "brand": "",
-   "desc": "Ursprung: Spanien; Klasse: I; 2-kg-Netz",
-   "price": 1.88,
-   "oldPrice": 2.49,
-   "refPrice": 0.94,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26213218/images/default/0/medium.jpg",
-   "cats": [
-    "橘子"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "橙子",
-    "kcal": 47,
-    "sugar": 9.4,
-    "fiber": 2.2,
-    "vitc": 53,
-    "score": 8,
-    "grade": "B"
    }
   },
   {
@@ -1101,33 +830,6 @@
    }
   },
   {
-   "id": 26066028,
-   "store": "ALDI SÜD",
-   "name": "Rinder-Gulasch",
-   "brand": "Meine Metzgerei",
-   "desc": "Vom Rind; 500-g-Packung",
-   "price": 6.69,
-   "oldPrice": 7.79,
-   "refPrice": 13.38,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066028/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "后腿瘦肉（炖 / 卷 / 丁）",
-    "p": 21,
-    "f": 4,
-    "c": 0,
-    "kcal": 120,
-    "pPct": 70,
-    "grade": "A"
-   }
-  },
-  {
    "id": 26273998,
    "store": "ALDI SÜD",
    "name": "Rinder-Hackfleisch XXL",
@@ -1209,33 +911,6 @@
    }
   },
   {
-   "id": 26066308,
-   "store": "ALDI SÜD",
-   "name": "Rinder-Rouladen XXL",
-   "brand": "Meine Metzgerei",
-   "desc": "Vom Rind; flüssig gewürzt; versch. Gewichte, z. B. 1000 g",
-   "price": 14.99,
-   "oldPrice": null,
-   "refPrice": 14.99,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066308/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "后腿瘦肉（炖 / 卷 / 丁）",
-    "p": 21,
-    "f": 4,
-    "c": 0,
-    "kcal": 120,
-    "pPct": 70,
-    "grade": "A"
-   }
-  },
-  {
    "id": 26272083,
    "store": "ALDI SÜD",
    "name": "Rinderhackfleisch XXL",
@@ -1260,60 +935,6 @@
     "kcal": 215,
     "pPct": 37,
     "grade": "C"
-   }
-  },
-  {
-   "id": 26065298,
-   "store": "ALDI SÜD",
-   "name": "Steinofen-Pizza",
-   "brand": "Original Wagner",
-   "desc": "350-g-Packung",
-   "price": 1.49,
-   "oldPrice": 3.49,
-   "refPrice": 4.26,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26065298/images/default/0/medium.jpg",
-   "cats": [
-    "披萨"
-   ],
-   "nut": {
-    "label": "冷冻披萨（一般）",
-    "p": 10,
-    "f": 11,
-    "c": 28,
-    "kcal": 251,
-    "pPct": 16,
-    "grade": "E"
-   }
-  },
-  {
-   "id": 26065123,
-   "store": "ALDI SÜD",
-   "name": "Thunfisch",
-   "brand": "Almare",
-   "desc": "Mit Gemüse in Dressing; 185-g-Dose",
-   "price": 1.0,
-   "oldPrice": 1.29,
-   "refPrice": 5.41,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26065123/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "金枪鱼罐头（水浸 / 原汁）",
-    "p": 26,
-    "f": 1,
-    "c": 0,
-    "kcal": 113,
-    "pPct": 92,
-    "grade": "A"
    }
   },
   {
@@ -1344,156 +965,74 @@
    }
   },
   {
-   "id": 26130008,
+   "id": 26198873,
    "store": "EDEKA",
-   "name": "Angus Rinderfilets",
-   "brand": "Block House",
-   "desc": "Uruguay 100g",
-   "price": 4.99,
-   "oldPrice": null,
-   "refPrice": 49.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26130008/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "臀肉 / 里脊 / 烤牛肉",
-    "p": 22,
-    "f": 5,
-    "c": 0,
-    "kcal": 133,
-    "pPct": 66,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26128573,
-   "store": "EDEKA",
-   "name": "Bananen",
-   "brand": "Gut & Günstig",
-   "desc": "aus Costa Rica, 1kg",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 1.29,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26128573/images/default/0/medium.jpg",
-   "cats": [
-    "香蕉"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "香蕉",
-    "kcal": 89,
-    "sugar": 12.2,
-    "fiber": 2.6,
-    "vitc": 8.7,
-    "score": 3,
-    "grade": "D"
-   }
-  },
-  {
-   "id": 26114963,
-   "store": "EDEKA",
-   "name": "Bayerisches Hähnchen Brustfilet",
+   "name": "Bio Kräuterseitlinge",
    "brand": "",
-   "desc": "natur oder mariniert, HKL A, eiweißreich je 100g",
-   "price": 0.99,
+   "desc": "aus Deutschland 150g Packung",
+   "price": 2.49,
    "oldPrice": null,
-   "refPrice": 9.9,
+   "refPrice": 16.6,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26114963/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26118528,
-   "store": "EDEKA",
-   "name": "Bio-Skyr",
-   "brand": "Berchtesgadener Land",
-   "desc": "0,2% Fett 400g Becher",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 3.23,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118528/images/default/0/medium.jpg",
-   "cats": [
-    "Skyr"
-   ],
-   "nut": {
-    "label": "原味 Skyr",
-    "p": 11,
-    "f": 0.2,
-    "c": 4,
-    "kcal": 62,
-    "pPct": 71,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26130168,
-   "store": "EDEKA",
-   "name": "Blumenkohl",
-   "brand": "",
-   "desc": "aus Spanien/Frankreich Kl. I Stück",
-   "price": 1.99,
-   "oldPrice": null,
-   "refPrice": 1.99,
-   "unit": "Stk",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26130168/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198873/images/default/0/medium.jpg",
    "cats": [
     "蔬菜"
    ],
    "nut": {
     "scale": "produce",
-    "label": "花菜",
-    "kcal": 25,
-    "sugar": 1.9,
-    "fiber": 2.0,
-    "vitc": 48,
-    "score": 10,
-    "grade": "A"
+    "label": "蘑菇",
+    "kcal": 22,
+    "sugar": 2.0,
+    "fiber": 1.0,
+    "vitc": 2,
+    "score": 7,
+    "grade": "B"
    }
   },
   {
-   "id": 26130163,
+   "id": 26199768,
+   "store": "EDEKA",
+   "name": "Bio Lachs Filets  gefroren",
+   "brand": "Followfood",
+   "desc": "gefroren je 160/180g Packung",
+   "price": 6.99,
+   "oldPrice": null,
+   "refPrice": 43.69,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26199768/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26198738,
    "store": "EDEKA",
    "name": "Brokkoli",
    "brand": "Gut & Günstig",
-   "desc": "aus Spanien/Italien, KI. I 500g Bund",
-   "price": 1.11,
+   "desc": "aus Spanien/Italien, Kl. I 500g Bund",
+   "price": 1.29,
    "oldPrice": null,
-   "refPrice": 2.22,
+   "refPrice": 2.58,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26130163/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198738/images/default/0/medium.jpg",
    "cats": [
     "蔬菜"
    ],
@@ -1509,1136 +1048,75 @@
    }
   },
   {
-   "id": 26122858,
+   "id": 26159013,
    "store": "EDEKA",
-   "name": "Champignons",
-   "brand": "",
-   "desc": "braun, aus Polen, Kl. I 400g Schale",
-   "price": 1.49,
-   "oldPrice": null,
-   "refPrice": 3.72,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26122858/images/default/0/medium.jpg",
-   "cats": [
-    "蔬菜"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "蘑菇",
-    "kcal": 22,
-    "sugar": 2.0,
-    "fiber": 1.0,
-    "vitc": 2,
-    "score": 7,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26129673,
-   "store": "EDEKA",
-   "name": "Clementinen",
-   "brand": "",
-   "desc": "HINWEIS: MIT EDEKA APP 3.49 € aus Griechenland/Spanien, Kl. I 2,3 kg Kiste",
-   "price": 3.99,
-   "oldPrice": null,
-   "refPrice": 1.73,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": true,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26129673/images/default/0/medium.jpg",
-   "cats": [
-    "橘子"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "橘子 / 克莱门氏小柑橘",
-    "kcal": 47,
-    "sugar": 9.2,
-    "fiber": 1.7,
-    "vitc": 49,
-    "score": 6,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26127833,
-   "store": "EDEKA",
-   "name": "Festtags-Lachs",
-   "brand": "Edeka Genussmomente",
-   "desc": "trockengesalzen, in Scheiben geschnitten, aufgetaut 300g Packung",
-   "price": 6.79,
-   "oldPrice": null,
-   "refPrice": 22.63,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26127833/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26129113,
-   "store": "EDEKA",
-   "name": "Fischstäbchen",
-   "brand": "Frosta",
-   "desc": "Schlemmerfilet und weitere Sorten gefroren je 240-450g Packung",
-   "price": 2.99,
-   "oldPrice": null,
-   "refPrice": 6.64,
-   "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26129113/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "裹粉鱼 / 炸鱼柳",
-    "p": 12,
-    "f": 9,
-    "c": 18,
-    "kcal": 201,
-    "pPct": 24,
-    "grade": "E"
-   }
-  },
-  {
-   "id": 26130138,
-   "store": "EDEKA",
-   "name": "Frische Champignons",
-   "brand": "Gut & Günstig",
-   "desc": "braun, aus Polen, Kl. I 400g Schale",
-   "price": 1.49,
-   "oldPrice": null,
-   "refPrice": 3.72,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26130138/images/default/0/medium.jpg",
-   "cats": [
-    "蔬菜"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "蘑菇",
-    "kcal": 22,
-    "sugar": 2.0,
-    "fiber": 1.0,
-    "vitc": 2,
-    "score": 7,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26129683,
-   "store": "EDEKA",
-   "name": "Heidelbeeren",
-   "brand": "",
-   "desc": "aus Peru, Kl. I 300g Packung",
-   "price": 3.99,
-   "oldPrice": null,
-   "refPrice": 13.3,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26129683/images/default/0/medium.jpg",
-   "cats": [
-    "莓果"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "蓝莓",
-    "kcal": 57,
-    "sugar": 10,
-    "fiber": 2.4,
-    "vitc": 9.7,
-    "score": 5,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26130003,
-   "store": "EDEKA",
-   "name": "Himbeeren",
-   "brand": "Driscoll's",
-   "desc": "aus Portugal/Marokko, Kl. I 125g Packung",
+   "name": "Cambozola",
+   "brand": "Käserei Champignon",
+   "desc": "mit der raffi nierten Würze blauer Edelkulturen, Rougette mit fein-würzigem Geschmack oder Allgäuer Rahm-Torte cremig-mild Deutsche Weichkäse, laktosefrei  70/65% Fett i. Tr. , je 100g",
    "price": 1.79,
-   "oldPrice": null,
-   "refPrice": 14.32,
+   "oldPrice": 2.59,
+   "refPrice": 17.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26130003/images/default/0/medium.jpg",
-   "cats": [
-    "莓果"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "覆盆子",
-    "kcal": 52,
-    "sugar": 4.4,
-    "fiber": 6.5,
-    "vitc": 26,
-    "score": 8,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26122223,
-   "store": "EDEKA",
-   "name": "Hähnchen Oberschenkel",
-   "brand": "Donautal",
-   "desc": "600g Packung",
-   "price": 4.79,
-   "oldPrice": null,
-   "refPrice": 7.98,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26122223/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "去骨鸡腿（带皮）",
-    "p": 17,
-    "f": 14,
-    "c": 0,
-    "kcal": 194,
-    "pPct": 35,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26118128,
-   "store": "EDEKA",
-   "name": "Hähnchen-Brustfilet",
-   "brand": "",
-   "desc": "natur oder mariniert, eiweißreich, HKL. A je 100g",
-   "price": 0.99,
-   "oldPrice": 1.59,
-   "refPrice": 9.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118128/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26115028,
-   "store": "EDEKA",
-   "name": "Hähnchen-Innenbrustfilet",
-   "brand": "Gut & Günstig",
-   "desc": "frisch 400g Packung",
-   "price": 4.99,
-   "oldPrice": null,
-   "refPrice": 12.47,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26115028/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26127883,
-   "store": "EDEKA",
-   "name": "Lachs Carpaccio",
-   "brand": "Edeka Genussmomente",
-   "desc": "Lachsfilet aus Norwegen mit leichtwürziger Vinaigrette und gehobeltem Parmigiano Reggiano g.U., 124g Packung",
-   "price": 3.39,
-   "oldPrice": 4.49,
-   "refPrice": 27.34,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26127883/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26118193,
-   "store": "EDEKA",
-   "name": "Lachs Filets",
-   "brand": "Costa",
-   "desc": "2 Stück, gefroren 250g Packung",
-   "price": 6.99,
-   "oldPrice": 9.99,
-   "refPrice": 27.96,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118193/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26128528,
-   "store": "EDEKA",
-   "name": "Lachsfilets Kräuter Knoblauch",
-   "brand": "",
-   "desc": "aus kontrollierter Aquakultur, 100g",
-   "price": 2.69,
-   "oldPrice": null,
-   "refPrice": 26.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26128528/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26120088,
-   "store": "EDEKA",
-   "name": "Lachssteak",
-   "brand": "",
-   "desc": "100g",
-   "price": 1.49,
-   "oldPrice": null,
-   "refPrice": 14.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26120088/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26130018,
-   "store": "EDEKA",
-   "name": "Lammfilet",
-   "brand": "",
-   "desc": "frisch, natur oder mariniert je 100g",
-   "price": 3.99,
-   "oldPrice": null,
-   "refPrice": 39.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26130018/images/default/0/medium.jpg",
-   "cats": [
-    "羊肉"
-   ],
-   "nut": {
-    "label": "羊里脊 / 羊背",
-    "p": 20,
-    "f": 5,
-    "c": 0,
-    "kcal": 125,
-    "pPct": 64,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26119548,
-   "store": "EDEKA",
-   "name": "Lammkeule",
-   "brand": "",
-   "desc": "Neuseeländische Lammkeule frisch, mit Knochen 100g",
-   "price": 1.49,
-   "oldPrice": null,
-   "refPrice": 14.9,
-   "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26119548/images/default/0/medium.jpg",
-   "cats": [
-    "羊肉"
-   ],
-   "nut": {
-    "label": "羊腿",
-    "p": 19,
-    "f": 10,
-    "c": 0,
-    "kcal": 166,
-    "pPct": 46,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26120423,
-   "store": "EDEKA",
-   "name": "Minigurken",
-   "brand": "",
-   "desc": "aus Bayern, Kl. I 500g Netz",
-   "price": 2.99,
-   "oldPrice": null,
-   "refPrice": 5.98,
-   "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26120423/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26159013/images/default/0/medium.jpg",
    "cats": [
     "蔬菜"
    ],
    "nut": {
     "scale": "produce",
-    "label": "黄瓜",
-    "kcal": 15,
-    "sugar": 1.7,
-    "fiber": 0.5,
-    "vitc": 2.8,
-    "score": 7,
+    "label": "蔬菜（一般）",
+    "kcal": 30,
+    "sugar": 3,
+    "fiber": 2,
+    "vitc": 15,
+    "score": 9,
     "grade": "B"
    }
   },
   {
-   "id": 26122428,
+   "id": 26201453,
    "store": "EDEKA",
-   "name": "Protein Waffle Bar",
-   "brand": "Maxi Nutrition",
-   "desc": "je 39g Riegel",
-   "price": 1.49,
-   "oldPrice": null,
-   "refPrice": 38.21,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26122428/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "蛋白棒",
-    "p": 33,
-    "f": 14,
-    "c": 33,
-    "kcal": 390,
-    "pPct": 34,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26129993,
-   "store": "EDEKA",
-   "name": "Riesenorangen Navelinas",
-   "brand": "Edeka Herzstücke",
-   "desc": "HINWEIS: MIT EDEKA APP 2.99 € aus Spanien/Griechenland, Kl. I 2kg Packung",
-   "price": 3.33,
-   "oldPrice": null,
-   "refPrice": 1.67,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": true,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26129993/images/default/0/medium.jpg",
-   "cats": [
-    "橘子"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "橙子",
-    "kcal": 47,
-    "sugar": 9.4,
-    "fiber": 2.2,
-    "vitc": 53,
-    "score": 8,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26115353,
-   "store": "EDEKA",
-   "name": "Rinder Unterschale",
-   "brand": "Hofgut Schwaige",
-   "desc": "für Rouladen oder Braten, aus dem Qualitätsfleisch 100g",
-   "price": 2.49,
-   "oldPrice": null,
-   "refPrice": 24.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26115353/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "牛肉（一般）",
-    "p": 20,
-    "f": 10,
-    "c": 0,
-    "kcal": 170,
-    "pPct": 47,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26118808,
-   "store": "EDEKA",
-   "name": "Rinder Unterschale",
-   "brand": "Vinzenzmurr",
-   "desc": "für Rouladen oder Braten, aus dem Qualitätsfleisch Marke „Hofgut Schwaige“ 100 g",
-   "price": 2.49,
-   "oldPrice": null,
-   "refPrice": 24.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118808/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "牛肉（一般）",
-    "p": 20,
-    "f": 10,
-    "c": 0,
-    "kcal": 170,
-    "pPct": 47,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26122113,
-   "store": "EDEKA",
-   "name": "Rinder-Beinscheibe",
-   "brand": "Südbayerische Fleischwaren",
-   "desc": "z.B. 456g Packung",
-   "price": 7.25,
-   "oldPrice": null,
-   "refPrice": 15.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26122113/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "牛腱（带骨切片）",
-    "p": 20,
-    "f": 6,
-    "c": 0,
-    "kcal": 134,
-    "pPct": 60,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26115023,
-   "store": "EDEKA",
-   "name": "Rinder-Gulasch",
-   "brand": "Gut & Günstig",
-   "desc": "aus der Keule 500g Packung",
-   "price": 7.79,
-   "oldPrice": null,
-   "refPrice": 15.58,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26115023/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "后腿瘦肉（炖 / 卷 / 丁）",
-    "p": 21,
-    "f": 4,
-    "c": 0,
-    "kcal": 120,
-    "pPct": 70,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26115018,
-   "store": "EDEKA",
-   "name": "Rinder-Rumpsteaks",
-   "brand": "Südbayerische Fleischwaren",
-   "desc": "ohne Knochen 320g Packung",
-   "price": 9.99,
-   "oldPrice": null,
-   "refPrice": 31.22,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26115018/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "西冷 / 肋眼",
-    "p": 22,
-    "f": 6,
-    "c": 0,
-    "kcal": 142,
-    "pPct": 62,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26118188,
-   "store": "EDEKA",
-   "name": "Ristorante Pizza",
-   "brand": "Dr. Oetker",
-   "desc": "oder Bistro Flammkuchen gefroren je 265–390g Packung",
-   "price": 1.79,
-   "oldPrice": 3.49,
-   "refPrice": 6.75,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118188/images/default/0/medium.jpg",
-   "cats": [
-    "披萨"
-   ],
-   "nut": {
-    "label": "冷冻披萨（一般）",
-    "p": 10,
-    "f": 11,
-    "c": 28,
-    "kcal": 251,
-    "pPct": 16,
-    "grade": "E"
-   }
-  },
-  {
-   "id": 26128548,
-   "store": "EDEKA",
-   "name": "Rotbarschfilets",
-   "brand": "",
-   "desc": "ideal zum Braten 100g",
-   "price": 2.49,
-   "oldPrice": null,
-   "refPrice": 24.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26128548/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "白肉鱼（鳕鱼等）",
-    "p": 18,
-    "f": 1,
-    "c": 0,
-    "kcal": 81,
-    "pPct": 89,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26120013,
-   "store": "EDEKA",
-   "name": "Seelachsfilet",
-   "brand": "",
-   "desc": "Frisches Seelachsfilet ideal als Backfisch 100g",
-   "price": 1.99,
-   "oldPrice": null,
-   "refPrice": 19.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26120013/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "白肉鱼（鳕鱼等）",
-    "p": 18,
-    "f": 1,
-    "c": 0,
-    "kcal": 81,
-    "pPct": 89,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26129413,
-   "store": "EDEKA",
-   "name": "Skyr Natur",
-   "brand": "Berchtesgadener Land",
-   "desc": "0,2% Fett 400g Becher",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 3.23,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26129413/images/default/0/medium.jpg",
-   "cats": [
-    "Skyr"
-   ],
-   "nut": {
-    "label": "原味 Skyr",
-    "p": 11,
-    "f": 0.2,
-    "c": 4,
-    "kcal": 62,
-    "pPct": 71,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26128718,
-   "store": "EDEKA",
-   "name": "Sockeye Wildlachs",
-   "brand": "Edeka Herzstücke",
-   "desc": "100g Packung",
-   "price": 3.99,
-   "oldPrice": null,
-   "refPrice": 39.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26128718/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "野生三文鱼",
-    "p": 22,
-    "f": 5,
-    "c": 0,
-    "kcal": 133,
-    "pPct": 66,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26118508,
-   "store": "EDEKA",
-   "name": "Speisequark",
-   "brand": "Gut & Günstig",
-   "desc": "Magerstufe 500g Becher",
-   "price": 0.99,
-   "oldPrice": null,
-   "refPrice": 1.98,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118508/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "低脂夸克（Magerstufe）",
-    "p": 12,
-    "f": 0.3,
-    "c": 4,
-    "kcal": 67,
-    "pPct": 72,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26129423,
-   "store": "EDEKA",
-   "name": "Speisequark Magerstufe",
-   "brand": "Gut & Günstig",
-   "desc": "500g Becher",
-   "price": 0.99,
-   "oldPrice": null,
-   "refPrice": 1.98,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26129423/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "低脂夸克（Magerstufe）",
-    "p": 12,
-    "f": 0.3,
-    "c": 4,
-    "kcal": 67,
-    "pPct": 72,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26128518,
-   "store": "EDEKA",
-   "name": "Tilapiafilet",
-   "brand": "",
-   "desc": "aufgetaut, Buntbarsch aus Aquakultur, ohne Haut 100g",
-   "price": 1.49,
-   "oldPrice": null,
-   "refPrice": 14.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26128518/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "白肉鱼（鳕鱼等）",
-    "p": 18,
-    "f": 1,
-    "c": 0,
-    "kcal": 81,
-    "pPct": 89,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26128538,
-   "store": "EDEKA",
-   "name": "Wolfsbarsch",
-   "brand": "",
-   "desc": "aus kontrollierter Aquakultur, mit mediterranen Kräutern ein Genuss, 100g",
-   "price": 1.89,
-   "oldPrice": null,
-   "refPrice": 18.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26128538/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "海鲷 / 鲈鱼",
-    "p": 19,
-    "f": 4,
-    "c": 0,
-    "kcal": 112,
-    "pPct": 68,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26112718,
-   "store": "EDEKA",
-   "name": "Zander",
-   "brand": "Followfood",
-   "desc": "gefroren 200g Packung",
-   "price": 5.99,
-   "oldPrice": null,
-   "refPrice": 29.95,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26112718/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "白肉鱼（鳕鱼等）",
-    "p": 18,
-    "f": 1,
-    "c": 0,
-    "kcal": 81,
-    "pPct": 89,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26118243,
-   "store": "EDEKA",
-   "name": "Zander Filets",
-   "brand": "Followfish",
-   "desc": "gefroren 200g Packung",
-   "price": 5.99,
-   "oldPrice": null,
-   "refPrice": 29.95,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118243/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "白肉鱼（鳕鱼等）",
-    "p": 18,
-    "f": 1,
-    "c": 0,
-    "kcal": 81,
-    "pPct": 89,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26119793,
-   "store": "EDEKA",
-   "name": "Zillertaler Bergkäse",
-   "brand": "Fischer Metzgerei",
-   "desc": "Österreichischer Hartkäse aus Heumilch 45% Fett i. Tr. 100g",
+   "name": "Cambozola Weichkäse",
+   "brand": "Käserei Champignon",
+   "desc": "Rougette oder Allgäuer Rahm-Torte* Deutsche Weichkäse 70/65% Fett i. Tr., je 100g",
    "price": 1.79,
    "oldPrice": null,
    "refPrice": 17.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26119793/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "鱼（一般）",
-    "p": 18,
-    "f": 5,
-    "c": 0,
-    "kcal": 117,
-    "pPct": 62,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26195603,
-   "store": "Kaufland",
-   "name": "Bio Rinderhackfleisch",
-   "brand": "K-Bio",
-   "desc": "Bioland zum Braten, gekühlt je 400-g-Packg.",
-   "price": 5.59,
-   "oldPrice": null,
-   "refPrice": 13.97,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26195603/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "牛肉馅",
-    "p": 20,
-    "f": 15,
-    "c": 0,
-    "kcal": 215,
-    "pPct": 37,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26191758,
-   "store": "Kaufland",
-   "name": "Bluccoli Mini Blumenkohl",
-   "brand": "",
-   "desc": "Span. Bluccoli Mini-Blumenkohl und -Broccoli, Kl. I je 2-St.-Packg.",
-   "price": 2.49,
-   "oldPrice": null,
-   "refPrice": 1.25,
-   "unit": "Stk",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26191758/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26201453/images/default/0/medium.jpg",
    "cats": [
     "蔬菜"
    ],
    "nut": {
     "scale": "produce",
-    "label": "花菜",
-    "kcal": 25,
-    "sugar": 1.9,
-    "fiber": 2.0,
-    "vitc": 48,
-    "score": 10,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26197418,
-   "store": "Kaufland",
-   "name": "Erdbeeren",
-   "brand": "",
-   "desc": "Griech./ägypt. Erdbeeren Kl. I je 250-g-Schale",
-   "price": 2.99,
-   "oldPrice": null,
-   "refPrice": 11.96,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26197418/images/default/0/medium.jpg",
-   "cats": [
-    "莓果"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "草莓",
-    "kcal": 32,
-    "sugar": 4.9,
-    "fiber": 2.0,
-    "vitc": 59,
-    "score": 10,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26188698,
-   "store": "Kaufland",
-   "name": "Forellen-Caviar",
-   "brand": "Büsumer Feinkost",
-   "desc": "aus Forellenrogen, knackig mit mildem, frischem Geschmack, gekühlt je 50-g-Glas",
-   "price": 4.44,
-   "oldPrice": null,
-   "refPrice": 88.8,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26188698/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "鳟鱼",
-    "p": 20,
-    "f": 3.5,
-    "c": 0,
-    "kcal": 112,
-    "pPct": 72,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26202343,
-   "store": "Kaufland",
-   "name": "Gegrillte Champignons",
-   "brand": "",
-   "desc": "100 g",
-   "price": 1.49,
-   "oldPrice": null,
-   "refPrice": 14.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26202343/images/default/0/medium.jpg",
-   "cats": [
-    "蔬菜"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "蘑菇",
-    "kcal": 22,
-    "sugar": 2.0,
-    "fiber": 1.0,
-    "vitc": 2,
-    "score": 7,
+    "label": "蔬菜（一般）",
+    "kcal": 30,
+    "sugar": 3,
+    "fiber": 2,
+    "vitc": 15,
+    "score": 9,
     "grade": "B"
    }
   },
   {
-   "id": 26202348,
-   "store": "Kaufland",
-   "name": "Grüne Peperoni",
+   "id": 26201193,
+   "store": "EDEKA",
+   "name": "Chili-Garnelen",
    "brand": "",
-   "desc": "100 g",
-   "price": 0.99,
+   "desc": "in fruchtig-pikantem Dressing 100 g",
+   "price": 3.49,
    "oldPrice": null,
-   "refPrice": 9.9,
+   "refPrice": 34.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26202348/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26201193/images/default/0/medium.jpg",
    "cats": [
     "蔬菜"
    ],
@@ -2654,237 +1132,101 @@
    }
   },
   {
-   "id": 26185213,
-   "store": "Kaufland",
-   "name": "Heringsspezialitäten",
-   "brand": "K-Classic",
-   "desc": "Rollmops Bismarckhering oder Bratheringsfilets in würzigem Marinadenaufguss, gekühlt je 500-g-Glas 250 g ATG",
-   "price": 2.0,
+   "id": 26160538,
+   "store": "EDEKA",
+   "name": "Erdbeeren",
+   "brand": "",
+   "desc": "aus Griechenland Kl. I 250g Packung",
+   "price": 2.49,
    "oldPrice": null,
-   "refPrice": 8.0,
+   "refPrice": 9.96,
    "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26185213/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "鲭鱼 / 鲱鱼",
-    "p": 18,
-    "f": 15,
-    "c": 0,
-    "kcal": 207,
-    "pPct": 35,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26197393,
-   "store": "Kaufland",
-   "name": "Himbeeren",
-   "brand": "Driscoll's",
-   "desc": "Portug./marokk. Himbeeren Kl. I je 200-g-Packg.",
-   "price": 2.99,
-   "oldPrice": null,
-   "refPrice": 14.95,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26197393/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160538/images/default/0/medium.jpg",
    "cats": [
     "莓果"
    ],
    "nut": {
     "scale": "produce",
-    "label": "覆盆子",
-    "kcal": 52,
-    "sugar": 4.4,
-    "fiber": 6.5,
-    "vitc": 26,
-    "score": 8,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26193253,
-   "store": "Kaufland",
-   "name": "Hähnchen-Minutenschnitzel",
-   "brand": "K-Purland",
-   "desc": "aus dem Brustfilet, gekühlt je 400-g-Packg.",
-   "price": 3.79,
-   "oldPrice": null,
-   "refPrice": 9.47,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26193253/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
+    "label": "草莓",
+    "kcal": 32,
+    "sugar": 4.9,
+    "fiber": 2.0,
+    "vitc": 59,
+    "score": 10,
     "grade": "A"
    }
   },
   {
-   "id": 26195413,
-   "store": "Kaufland",
-   "name": "Hähnchen-Unterschenkel XXL",
-   "brand": "K-Purland",
-   "desc": "am Knochen, gekühlt je 1-kg-Großpackg.",
+   "id": 26199713,
+   "store": "EDEKA",
+   "name": "Forellen",
+   "brand": "",
+   "desc": "küchenfertig ausgenommen 100g",
+   "price": 1.19,
+   "oldPrice": null,
+   "refPrice": 11.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26199713/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "鳟鱼",
+    "p": 20,
+    "f": 3.5,
+    "c": 0,
+    "kcal": 112,
+    "pPct": 72,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26202943,
+   "store": "EDEKA",
+   "name": "Goat Bar Proteinriegel",
+   "brand": "ESN",
+   "desc": "Powersnack aus Protein und Haferflocken, gesüßt mit Datteln und Honig je 55g Riegel",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 36.18,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26202943/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "蛋白棒",
+    "p": 33,
+    "f": 14,
+    "c": 33,
+    "kcal": 390,
+    "pPct": 34,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26198668,
+   "store": "EDEKA",
+   "name": "Heidelbeeren",
+   "brand": "",
+   "desc": "aus Peru, Kl. I 300g Packung",
    "price": 3.99,
    "oldPrice": null,
-   "refPrice": 3.99,
+   "refPrice": 13.3,
    "unit": "kg",
-   "from": "2026-12-17T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26195413/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡腿（带皮）",
-    "p": 18,
-    "f": 11,
-    "c": 0,
-    "kcal": 171,
-    "pPct": 42,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26195393,
-   "store": "Kaufland",
-   "name": "Hähnchenbrust",
-   "brand": "Gutfried",
-   "desc": "oder Putenbrust natur, gepökelt, geräuchert und gegart, gekühlt je 100-g-Packg.",
-   "price": 1.79,
-   "oldPrice": null,
-   "refPrice": 17.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26195393/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26188268,
-   "store": "Kaufland",
-   "name": "Hähnchenbrustfilet",
-   "brand": "K-Wertschätze",
-   "desc": "Teilstücke je 100 g",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 12.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26188268/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26187918,
-   "store": "Kaufland",
-   "name": "K-Gold Edition Clementinen",
-   "brand": "Kaufland",
-   "desc": "Span. Clementinen Sorte laut Auszeichnung, Kl. I je 750-g-Netz",
-   "price": 2.49,
-   "oldPrice": null,
-   "refPrice": 3.32,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26187918/images/default/0/medium.jpg",
-   "cats": [
-    "橘子"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "橘子 / 克莱门氏小柑橘",
-    "kcal": 47,
-    "sugar": 9.2,
-    "fiber": 1.7,
-    "vitc": 49,
-    "score": 6,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26192088,
-   "store": "Kaufland",
-   "name": "K-Gold Edition Lammkeule",
-   "brand": "Kaufland",
-   "desc": "mit Knochen, gekühlt je kg",
-   "price": 12.99,
-   "oldPrice": null,
-   "refPrice": 12.99,
-   "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26192088/images/default/0/medium.jpg",
-   "cats": [
-    "羊肉"
-   ],
-   "nut": {
-    "label": "羊腿",
-    "p": 19,
-    "f": 10,
-    "c": 0,
-    "kcal": 166,
-    "pPct": 46,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26197563,
-   "store": "Kaufland",
-   "name": "Kulturheidelbeeren",
-   "brand": "Driscoll's",
-   "desc": "Peruan. Kulturheidelbeeren »Sweetest Batch«, Kl. I je 300-g-Packg.",
-   "price": 4.99,
-   "oldPrice": null,
-   "refPrice": 16.63,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26197563/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198668/images/default/0/medium.jpg",
    "cats": [
     "莓果"
    ],
@@ -2900,135 +1242,241 @@
    }
   },
   {
-   "id": 26195313,
-   "store": "Kaufland",
-   "name": "Neuseeland Lammbraten",
-   "brand": "Weida",
-   "desc": "mit Knochen, Stück ca. 1,7 - 2,9 kg, tiefgefroren je kg",
-   "price": 9.99,
-   "oldPrice": null,
-   "refPrice": 9.99,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26195313/images/default/0/medium.jpg",
-   "cats": [
-    "羊肉"
-   ],
-   "nut": {
-    "label": "羊肉（一般）",
-    "p": 18,
-    "f": 15,
-    "c": 0,
-    "kcal": 207,
-    "pPct": 35,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26189778,
-   "store": "Kaufland",
-   "name": "ORGANIC Bio Bananen",
-   "brand": "K-Bio",
-   "desc": "Ecuador./dominik.  je kg",
-   "price": 1.79,
-   "oldPrice": null,
-   "refPrice": 1.79,
-   "unit": "Stk",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26189778/images/default/0/medium.jpg",
-   "cats": [
-    "香蕉"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "香蕉",
-    "kcal": 89,
-    "sugar": 12.2,
-    "fiber": 2.6,
-    "vitc": 8.7,
-    "score": 3,
-    "grade": "D"
-   }
-  },
-  {
-   "id": 26195723,
-   "store": "Kaufland",
-   "name": "Orangen",
-   "brand": "",
-   "desc": "Span. Sorte laut Auszeichnung, Kl. I je 2-kg-Netz",
+   "id": 26206493,
+   "store": "EDEKA",
+   "name": "Himbeeren",
+   "brand": "Driscoll's",
+   "desc": "aus Portugal/Marokko, Kl. I 125g Packung, 3 Packungen 5.-",
    "price": 1.99,
    "oldPrice": null,
-   "refPrice": 0.99,
+   "refPrice": 15.92,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26195723/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26206493/images/default/0/medium.jpg",
    "cats": [
-    "橘子"
+    "莓果"
    ],
    "nut": {
     "scale": "produce",
-    "label": "橙子",
-    "kcal": 47,
-    "sugar": 9.4,
-    "fiber": 2.2,
-    "vitc": 53,
+    "label": "覆盆子",
+    "kcal": 52,
+    "sugar": 4.4,
+    "fiber": 6.5,
+    "vitc": 26,
     "score": 8,
     "grade": "B"
    }
   },
   {
-   "id": 26191968,
-   "store": "Kaufland",
-   "name": "Party-Gurken",
-   "brand": "K-Classic",
-   "desc": "fein-würzig je 530-g-Glas",
-   "price": 1.0,
+   "id": 26161008,
+   "store": "EDEKA",
+   "name": "Hähnchen Minutenschnitzel",
+   "brand": "Gut & Günstig",
+   "desc": "400g Packung",
+   "price": 4.99,
    "oldPrice": null,
-   "refPrice": 1.89,
+   "refPrice": 12.47,
    "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26191968/images/default/0/medium.jpg",
-   "cats": [
-    "蔬菜"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "黄瓜",
-    "kcal": 15,
-    "sugar": 1.7,
-    "fiber": 0.5,
-    "vitc": 2.8,
-    "score": 7,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26202178,
-   "store": "Kaufland",
-   "name": "Premium-Aspik Florida Hähnchen",
-   "brand": "Reinert",
-   "desc": "Aspikspezialität mit zartem Hähnchenbrustfilet und fruchtigen Mandarinen- und Ananas-Stücken je 100 g",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 12.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26202178/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26161008/images/default/0/medium.jpg",
    "cats": [
     "鸡肉"
    ],
    "nut": {
-    "label": "鸡肉（一般）",
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26155738,
+   "store": "EDEKA",
+   "name": "Hähnchen-Schnitzel",
+   "brand": "Gut & Günstig",
+   "desc": "300g Packung",
+   "price": 2.99,
+   "oldPrice": null,
+   "refPrice": 9.97,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26155738/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26197958,
+   "store": "EDEKA",
+   "name": "Hähnchen-Unterschenkel",
+   "brand": "Donautal",
+   "desc": "600g Packung",
+   "price": 4.49,
+   "oldPrice": null,
+   "refPrice": 7.48,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26197958/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡腿（带皮）",
+    "p": 18,
+    "f": 11,
+    "c": 0,
+    "kcal": 171,
+    "pPct": 42,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26206593,
+   "store": "EDEKA",
+   "name": "Hähnchenbrust Filet-Teilstück",
+   "brand": "Gut & Günstig",
+   "desc": "frisch 600g Packung",
+   "price": 6.49,
+   "oldPrice": null,
+   "refPrice": 10.82,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26206593/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26200898,
+   "store": "EDEKA",
+   "name": "Hähnchenbrustfilet",
+   "brand": "Vinzenzmurr",
+   "desc": "zart und saftig, natur 100 g",
+   "price": 1.29,
+   "oldPrice": null,
+   "refPrice": 12.9,
+   "unit": "kg",
+   "from": "2026-12-21T23:00:00Z",
+   "to": "2026-12-22T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26200898/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26160363,
+   "store": "EDEKA",
+   "name": "Kabeljau Filet",
+   "brand": "",
+   "desc": "zart und saftig, fettarm, 100g",
+   "price": 2.99,
+   "oldPrice": null,
+   "refPrice": 29.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160363/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "白肉鱼（鳕鱼等）",
+    "p": 18,
+    "f": 1,
+    "c": 0,
+    "kcal": 81,
+    "pPct": 89,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26199808,
+   "store": "EDEKA",
+   "name": "Lachs",
+   "brand": "Mowi",
+   "desc": "Graved oder Naturell je 100g Packung",
+   "price": 4.99,
+   "oldPrice": null,
+   "refPrice": 49.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26199808/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26206883,
+   "store": "EDEKA",
+   "name": "Lammkeule",
+   "brand": "",
+   "desc": "Neuseeländische Lammkeule frisch, mit Knochen 100g",
+   "price": 1.49,
+   "oldPrice": null,
+   "refPrice": 14.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26206883/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "羊腿",
     "p": 19,
     "f": 10,
     "c": 0,
@@ -3038,290 +1486,46 @@
    }
   },
   {
-   "id": 26191348,
-   "store": "Kaufland",
-   "name": "Proteinriegel",
-   "brand": "KoRo",
-   "desc": "versch. Sorten je 55-g-Riegel",
-   "price": 1.79,
-   "oldPrice": null,
-   "refPrice": 32.55,
-   "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26191348/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "蛋白棒",
-    "p": 33,
-    "f": 14,
-    "c": 33,
-    "kcal": 390,
-    "pPct": 34,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26194588,
-   "store": "Kaufland",
-   "name": "Quäse-Minis Protein",
-   "brand": "Loose",
-   "desc": "Sauermilchkäse, 1,5 % Fett i. Tr., gekühlt je 115-g-Packg.",
-   "price": 1.59,
-   "oldPrice": null,
-   "refPrice": 13.83,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26194588/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "高蛋白食品（一般）",
-    "p": 15,
-    "f": 5,
-    "c": 10,
-    "kcal": 145,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26195128,
-   "store": "Kaufland",
-   "name": "Rinderfilet",
-   "brand": "K-Purland",
-   "desc": "am Stück zart und gereift, aus eigener Herstellung, gekühlt z. B. 700-g-Stück",
-   "price": 24.49,
-   "oldPrice": null,
-   "refPrice": 34.99,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26195128/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "臀肉 / 里脊 / 烤牛肉",
-    "p": 22,
-    "f": 5,
-    "c": 0,
-    "kcal": 133,
-    "pPct": 66,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26188803,
-   "store": "Kaufland",
-   "name": "Rinderschmorbraten",
-   "brand": "K-Wertschätze",
-   "desc": "aus der Keule, vom Jungbullen, garantiert gereift, aus eigener Herstellung je 100 g",
-   "price": 1.49,
-   "oldPrice": null,
-   "refPrice": 14.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26188803/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "后腿瘦肉（炖 / 卷 / 丁）",
-    "p": 21,
-    "f": 4,
-    "c": 0,
-    "kcal": 120,
-    "pPct": 70,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26194573,
-   "store": "Kaufland",
-   "name": "Speisequark",
-   "brand": "Milu",
-   "desc": "40 % Fett i. Tr. 40 % Fett i. Tr., gekühlt je 200-g-Packg.",
-   "price": 0.59,
-   "oldPrice": null,
-   "refPrice": 2.95,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26194573/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "全脂夸克（40 %）",
-    "p": 9,
-    "f": 11,
-    "c": 3,
-    "kcal": 147,
-    "pPct": 24,
-    "grade": "E"
-   }
-  },
-  {
-   "id": 26193203,
-   "store": "Kaufland",
-   "name": "Spritz Orange Peel & Spices",
-   "brand": "Chandon Garden",
-   "desc": "aromatisierter weinhaltiger Cocktail auf Basis von Schaumwein, mit Orangen-Kräuter-Note je 0,75-l-Fl.",
-   "price": 15.99,
-   "oldPrice": null,
-   "refPrice": 21.32,
-   "unit": "l",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26193203/images/default/0/medium.jpg",
-   "cats": [
-    "橘子"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "橙子",
-    "kcal": 47,
-    "sugar": 9.4,
-    "fiber": 2.2,
-    "vitc": 53,
-    "score": 8,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26186228,
-   "store": "Kaufland",
-   "name": "Thunfisch",
-   "brand": "Alakrana",
-   "desc": "in Sashimi-Qualität, 2 Premium-Cut-Steaks oder Saku am Stück für Sushi, tiefgefroren je 250-g-Packg.",
-   "price": 5.99,
-   "oldPrice": null,
-   "refPrice": 23.96,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26186228/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "金枪鱼",
-    "p": 23,
-    "f": 1,
-    "c": 0,
-    "kcal": 101,
-    "pPct": 91,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26185223,
-   "store": "Kaufland",
-   "name": "Thunfisch Gourmet Naturale",
-   "brand": "Saupiquet",
-   "desc": "(Abtropfgewicht 140 g) oder in Sonnenblumen- oder Olivenöl je 185-g-Dose",
-   "price": 2.0,
-   "oldPrice": null,
-   "refPrice": 10.81,
-   "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26185223/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "金枪鱼罐头（油浸，沥干）",
-    "p": 25,
-    "f": 8,
-    "c": 0,
-    "kcal": 172,
-    "pPct": 58,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26191743,
-   "store": "Kaufland",
-   "name": "Thunfisch-Steak",
-   "brand": "K-Blue Bay",
-   "desc": "mariniert, aufgetaut, gekühlt je 140-g-Packg.",
-   "price": 3.49,
-   "oldPrice": null,
-   "refPrice": 24.93,
-   "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26191743/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "金枪鱼",
-    "p": 23,
-    "f": 1,
-    "c": 0,
-    "kcal": 101,
-    "pPct": 91,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26196148,
-   "store": "Kaufland",
-   "name": "Wolfsbarsch",
+   "id": 26160978,
+   "store": "EDEKA",
+   "name": "Lammrücken",
    "brand": "",
-   "desc": "ausgenommen, aus Aquakultur je 100 g",
-   "price": 1.59,
-   "oldPrice": null,
-   "refPrice": 15.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26196148/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "海鲷 / 鲈鱼",
-    "p": 19,
-    "f": 4,
-    "c": 0,
-    "kcal": 112,
-    "pPct": 68,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26195298,
-   "store": "Kaufland",
-   "name": "XXL Clementinen",
-   "brand": "",
-   "desc": "Span. Clementinen XXL Sorte laut Auszeichnung, Kl. I je 2,3-kg-Karton",
+   "desc": "frisch, ohne Knochen, natur oder mariniert, 100g",
    "price": 3.99,
    "oldPrice": null,
-   "refPrice": 1.73,
+   "refPrice": 39.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26195298/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160978/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "羊里脊 / 羊背",
+    "p": 20,
+    "f": 5,
+    "c": 0,
+    "kcal": 125,
+    "pPct": 64,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26198568,
+   "store": "EDEKA",
+   "name": "Mandarinen",
+   "brand": "Edeka Genussmomente",
+   "desc": "oder Sanlucar Sorte s. Etikett, aus Spanien, Kl. I 750g Packung",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 2.65,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198568/images/default/0/medium.jpg",
    "cats": [
     "橘子"
    ],
@@ -3337,73 +1541,184 @@
    }
   },
   {
-   "id": 26194438,
-   "store": "Kaufland",
-   "name": "XXL Hähnchenflügel",
-   "brand": "K-Purland",
-   "desc": "HKL A, ohne Spitze, gekühlt je 1-kg-Großpackg.",
-   "price": 4.49,
+   "id": 26167878,
+   "store": "EDEKA",
+   "name": "Mandarinen",
+   "brand": "Edeka Herzstücke",
+   "desc": "aus Spanien, Kl. Extra, 1kg",
+   "price": 2.99,
    "oldPrice": null,
-   "refPrice": 4.49,
+   "refPrice": 2.99,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26194438/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26167878/images/default/0/medium.jpg",
    "cats": [
-    "鸡肉"
+    "橘子"
    ],
    "nut": {
-    "label": "鸡翅",
-    "p": 18,
-    "f": 15,
-    "c": 0,
-    "kcal": 207,
-    "pPct": 35,
+    "scale": "produce",
+    "label": "橘子 / 克莱门氏小柑橘",
+    "kcal": 47,
+    "sugar": 9.2,
+    "fiber": 1.7,
+    "vitc": 49,
+    "score": 6,
     "grade": "C"
    }
   },
   {
-   "id": 26193193,
-   "store": "Kaufland",
-   "name": "XXL-Hähnchen-Schnitte Cordon Bleu",
-   "brand": "Daily Kitchen",
-   "desc": "gefüllt, paniert, auch als Chili Cheese, gekühlt je 750-g-Großpackg.",
-   "price": 6.49,
+   "id": 26160528,
+   "store": "EDEKA",
+   "name": "Mandarinen",
+   "brand": "SanLucar",
+   "desc": "oder Edeka Selection Mandarinen Sorte s. Etikett, aus Spanien Kl. I 750g Packung",
+   "price": 1.99,
    "oldPrice": null,
-   "refPrice": 8.65,
+   "refPrice": 2.65,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26193193/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160528/images/default/0/medium.jpg",
    "cats": [
-    "鸡肉"
+    "橘子"
    ],
    "nut": {
-    "label": "裹粉鸡排 / 炸鸡块",
-    "p": 14,
-    "f": 12,
-    "c": 14,
-    "kcal": 220,
-    "pPct": 25,
+    "scale": "produce",
+    "label": "橘子 / 克莱门氏小柑橘",
+    "kcal": 47,
+    "sugar": 9.2,
+    "fiber": 1.7,
+    "vitc": 49,
+    "score": 6,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26198623,
+   "store": "EDEKA",
+   "name": "Orangen Navelina",
+   "brand": "SanLucar",
+   "desc": "oder Edeka Genussmomente aus Spanien Kl. I 1kg Packung",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 1.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198623/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橙子",
+    "kcal": 47,
+    "sugar": 9.4,
+    "fiber": 2.2,
+    "vitc": 53,
+    "score": 8,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26198158,
+   "store": "EDEKA",
+   "name": "Pizza",
+   "brand": "Gustavo Gusto",
+   "desc": "HINWEIS: MIT EDEKA APP 3.33 € gefroren je 410-480g Packung",
+   "price": 3.69,
+   "oldPrice": 4.99,
+   "refPrice": 9.0,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": true,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198158/images/default/0/medium.jpg",
+   "cats": [
+    "披萨"
+   ],
+   "nut": {
+    "label": "冷冻披萨（一般）",
+    "p": 10,
+    "f": 11,
+    "c": 28,
+    "kcal": 251,
+    "pPct": 16,
     "grade": "E"
    }
   },
   {
-   "id": 26195553,
-   "store": "Kaufland",
-   "name": "XXL-Rinderrouladen",
-   "brand": "K-Purland",
-   "desc": "vom Jungbullen, natur, zum Selbstfüllen, 5-St.-Großpackg., gekühlt je kg",
-   "price": 14.99,
+   "id": 26160288,
+   "store": "EDEKA",
+   "name": "Regenbogen-Forellenfilet",
+   "brand": "",
+   "desc": "rotfleischig, aus kontrollierter Aquakultur 100 g",
+   "price": 1.99,
    "oldPrice": null,
-   "refPrice": 14.99,
+   "refPrice": 19.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T18:00:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26195553/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160288/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "鳟鱼",
+    "p": 20,
+    "f": 3.5,
+    "c": 0,
+    "kcal": 112,
+    "pPct": 72,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26200948,
+   "store": "EDEKA",
+   "name": "Rinder Premiumsteak",
+   "brand": "Vinzenzmurr",
+   "desc": "vom Rind, Steakhüfte, extra zart gereift 100 g",
+   "price": 3.49,
+   "oldPrice": null,
+   "refPrice": 34.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26200948/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉（一般）",
+    "p": 20,
+    "f": 10,
+    "c": 0,
+    "kcal": 170,
+    "pPct": 47,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26198008,
+   "store": "EDEKA",
+   "name": "Rinder-Gulasch",
+   "brand": "Südbayerische Fleischwaren",
+   "desc": "aus der Keule 400g Packung",
+   "price": 8.49,
+   "oldPrice": null,
+   "refPrice": 21.22,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198008/images/default/0/medium.jpg",
    "cats": [
     "牛肉"
    ],
@@ -3415,6 +1730,195 @@
     "kcal": 120,
     "pPct": 70,
     "grade": "A"
+   }
+  },
+  {
+   "id": 26201773,
+   "store": "EDEKA",
+   "name": "Rinder-Hackfleisch",
+   "brand": "Südbayerische Fleischwaren",
+   "desc": "300g Packung",
+   "price": 4.44,
+   "oldPrice": null,
+   "refPrice": 14.8,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26201773/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉馅",
+    "p": 20,
+    "f": 15,
+    "c": 0,
+    "kcal": 215,
+    "pPct": 37,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26198018,
+   "store": "EDEKA",
+   "name": "Rinder-Rumpsteaks",
+   "brand": "Südbayerische Fleischwaren",
+   "desc": "320g Packung",
+   "price": 9.99,
+   "oldPrice": null,
+   "refPrice": 31.22,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198018/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "西冷 / 肋眼",
+    "p": 22,
+    "f": 6,
+    "c": 0,
+    "kcal": 142,
+    "pPct": 62,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26198673,
+   "store": "EDEKA",
+   "name": "Rindswürstchen",
+   "brand": "Edeka Regional",
+   "desc": "in feinem Saitling, Spitzenqualität 2x150g Duopack",
+   "price": 3.69,
+   "oldPrice": 4.49,
+   "refPrice": 12.3,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198673/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉（一般）",
+    "p": 20,
+    "f": 10,
+    "c": 0,
+    "kcal": 170,
+    "pPct": 47,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26197048,
+   "store": "EDEKA",
+   "name": "Sockeye Wildlachs",
+   "brand": "Edeka Herzstücke",
+   "desc": "100g Packung",
+   "price": 3.99,
+   "oldPrice": 4.29,
+   "refPrice": 39.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26197048/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "野生三文鱼",
+    "p": 22,
+    "f": 5,
+    "c": 0,
+    "kcal": 133,
+    "pPct": 66,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26201403,
+   "store": "EDEKA",
+   "name": "Soft Protein Bar",
+   "brand": "More Nutrition",
+   "desc": "HINWEIS: MIT EDEKA  APP 50 g Packung",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 39.8,
+   "unit": "kg",
+   "from": "2026-12-21T23:00:00Z",
+   "to": "2026-12-22T22:59:59Z",
+   "loyalty": true,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26201403/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "蛋白棒",
+    "p": 33,
+    "f": 14,
+    "c": 33,
+    "kcal": 390,
+    "pPct": 34,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26198123,
+   "store": "EDEKA",
+   "name": "Steinofen-Pizza",
+   "brand": "Original Wagner",
+   "desc": "oder Flammkuchen gefroren je 300-360g Packung",
+   "price": 1.99,
+   "oldPrice": 3.49,
+   "refPrice": 6.63,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198123/images/default/0/medium.jpg",
+   "cats": [
+    "披萨"
+   ],
+   "nut": {
+    "label": "冷冻披萨（一般）",
+    "p": 10,
+    "f": 11,
+    "c": 28,
+    "kcal": 251,
+    "pPct": 16,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26160153,
+   "store": "EDEKA",
+   "name": "Thunfisch Filets",
+   "brand": "Followfood",
+   "desc": "in eigenem Saft oder in Bio-Öl Abtropfgewicht 130/185g oder-Salat je 135-185g Packung",
+   "price": 2.49,
+   "oldPrice": null,
+   "refPrice": 13.46,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160153/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "金枪鱼罐头（油浸，沥干）",
+    "p": 25,
+    "f": 8,
+    "c": 0,
+    "kcal": 172,
+    "pPct": 58,
+    "grade": "B"
    }
   },
   {
@@ -3445,114 +1949,141 @@
    }
   },
   {
-   "id": 26167633,
+   "id": 26169928,
    "store": "Lidl",
-   "name": "Bio Mandarinen",
-   "brand": "",
-   "desc": "HINWEIS: MIT LIDL PLUS APP 1.99 € Clementinen Ursprung: Spanien/Italien Klasse I Je 750 g",
-   "price": 2.29,
+   "name": "Australische Lammkeule",
+   "brand": "Deluxe",
+   "desc": "Vom Merino Lamm, mit Knochen. Gekühlt. Ca. 1,8–2,5 kg kg",
+   "price": 12.99,
    "oldPrice": null,
-   "refPrice": 3.05,
+   "refPrice": 12.99,
    "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": true,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26167633/images/default/0/medium.jpg",
-   "cats": [
-    "橘子"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "橘子 / 克莱门氏小柑橘",
-    "kcal": 47,
-    "sugar": 9.2,
-    "fiber": 1.7,
-    "vitc": 49,
-    "score": 6,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26074338,
-   "store": "Lidl",
-   "name": "Bitter Orange Spritz",
-   "brand": "Allini",
-   "desc": "HINWEIS: NUR ONLINE VERFÜGBAR fruchtig & spritzig  11,5 % vol  Deutschland Je 0,75 l",
-   "price": 5.99,
-   "oldPrice": null,
-   "refPrice": 7.99,
-   "unit": "l",
-   "from": "2026-12-05T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26074338/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26169928/images/default/0/medium.jpg",
    "cats": [
-    "橘子"
+    "羊肉"
    ],
    "nut": {
-    "scale": "produce",
-    "label": "橙子",
-    "kcal": 47,
-    "sugar": 9.4,
-    "fiber": 2.2,
-    "vitc": 53,
-    "score": 8,
+    "label": "羊腿",
+    "p": 19,
+    "f": 10,
+    "c": 0,
+    "kcal": 166,
+    "pPct": 46,
     "grade": "B"
    }
   },
   {
-   "id": 26066458,
+   "id": 26166808,
    "store": "Lidl",
-   "name": "Caffè Ganze Bohnen",
-   "brand": "Lavazza",
-   "desc": "HINWEIS: MIT LIDL PLUS APP 11.49 € Je 1 kg",
-   "price": 12.88,
+   "name": "Backfisch XXL",
+   "brand": "Nordsee",
+   "desc": "oder Matjesfilets XXL Gekühlt. Je 280/310 g",
+   "price": 3.49,
    "oldPrice": null,
-   "refPrice": 12.88,
+   "refPrice": 12.46,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": true,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26066458/images/default/0/medium.jpg",
+   "from": "2026-12-22T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26166808/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "裹粉鱼 / 炸鱼柳",
+    "p": 12,
+    "f": 9,
+    "c": 18,
+    "kcal": 201,
+    "pPct": 24,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26278543,
+   "store": "Lidl",
+   "name": "Bauerngurken",
+   "brand": "",
+   "desc": "Ursprung: Spanien/Marokko Klasse I Je 750 g",
+   "price": 2.49,
+   "oldPrice": null,
+   "refPrice": 3.32,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26278543/images/default/0/medium.jpg",
    "cats": [
     "蔬菜"
    ],
    "nut": {
     "scale": "produce",
-    "label": "四季豆",
-    "kcal": 31,
-    "sugar": 3.3,
-    "fiber": 2.7,
-    "vitc": 12,
-    "score": 8,
+    "label": "黄瓜",
+    "kcal": 15,
+    "sugar": 1.7,
+    "fiber": 0.5,
+    "vitc": 2.8,
+    "score": 7,
     "grade": "B"
    }
   },
   {
-   "id": 26075848,
+   "id": 26281273,
    "store": "Lidl",
-   "name": "Deluxe Lachsspezialitäte",
-   "brand": "Sansibar",
-   "desc": "Versch. Sorten. Gekühlt. Je 123/150 g",
-   "price": 3.99,
+   "name": "Bio Brokkoli",
+   "brand": "",
+   "desc": "Ursprung: Italien/ Spanien Klasse I Je 400 g",
+   "price": 2.49,
    "oldPrice": null,
-   "refPrice": 32.44,
+   "refPrice": 6.23,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26075848/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26281273/images/default/0/medium.jpg",
    "cats": [
-    "鱼肉"
+    "蔬菜"
    ],
    "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
+    "scale": "produce",
+    "label": "西兰花",
+    "kcal": 34,
+    "sugar": 1.7,
+    "fiber": 2.6,
+    "vitc": 89,
+    "score": 11,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26279138,
+   "store": "Lidl",
+   "name": "Dattel-Cherrytomaten",
+   "brand": "",
+   "desc": "Ursprung: Spanien/ Marokko/Türkei Klasse I Je 500 g",
+   "price": 1.35,
+   "oldPrice": null,
+   "refPrice": 2.7,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26279138/images/default/0/medium.jpg",
+   "cats": [
+    "蔬菜"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "圣女果",
+    "kcal": 20,
+    "sugar": 3.0,
+    "fiber": 1.3,
+    "vitc": 14,
+    "score": 9,
+    "grade": "B"
    }
   },
   {
@@ -3584,19 +2115,74 @@
    }
   },
   {
-   "id": 26074698,
+   "id": 26279438,
+   "store": "Lidl",
+   "name": "Eierlikor",
+   "brand": "Gold Advocaat",
+   "desc": "20 % vol Je 0,7 l",
+   "price": 5.59,
+   "oldPrice": null,
+   "refPrice": 7.99,
+   "unit": "l",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26279438/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "鸡蛋",
+    "p": 12.6,
+    "f": 9.5,
+    "c": 0.7,
+    "kcal": 139,
+    "pPct": 36,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26280023,
+   "store": "Lidl",
+   "name": "Erdbeeren",
+   "brand": "",
+   "desc": "Ursprung: Ägypten/ Griechenland Klasse I Je 250 g",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 7.96,
+   "unit": "kg",
+   "from": "2026-12-22T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26280023/images/default/0/medium.jpg",
+   "cats": [
+    "莓果"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "草莓",
+    "kcal": 32,
+    "sugar": 4.9,
+    "fiber": 2.0,
+    "vitc": 59,
+    "score": 10,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26160328,
    "store": "Lidl",
    "name": "Fischstäbchen XXL",
-   "brand": "Iglo",
-   "desc": "oder Filegro XXL Tiefgefroren. Je 480/728/840 g",
-   "price": 4.44,
+   "brand": "Nordsee",
+   "desc": "Tiefgefroren. Je 900 g",
+   "price": 4.99,
    "oldPrice": null,
-   "refPrice": 6.1,
+   "refPrice": 5.54,
    "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26074698/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160328/images/default/0/medium.jpg",
    "cats": [
     "鱼肉"
    ],
@@ -3611,46 +2197,101 @@
    }
   },
   {
-   "id": 26071373,
+   "id": 26285458,
    "store": "Lidl",
-   "name": "Haarklammer",
-   "brand": "Invisibobble",
-   "desc": "Details im Prospekt",
-   "price": 4.99,
+   "name": "Frühlings Quark",
+   "brand": "Milram",
+   "desc": "oder Sour Cream/ Zaziki Gekühlt. Je 379 g",
+   "price": 1.99,
    "oldPrice": null,
-   "refPrice": 1.25,
-   "unit": "Stk",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "refPrice": 5.25,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26071373/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26285458/images/default/0/medium.jpg",
    "cats": [
-    "羊肉"
+    "高蛋白"
    ],
    "nut": {
-    "label": "羊肉（一般）",
-    "p": 18,
-    "f": 15,
-    "c": 0,
-    "kcal": 207,
-    "pPct": 35,
+    "label": "夸克（脂肪档未标，按 20 % 估）",
+    "p": 11,
+    "f": 5,
+    "c": 3,
+    "kcal": 101,
+    "pPct": 44,
     "grade": "C"
    }
   },
   {
-   "id": 26070313,
+   "id": 26161043,
+   "store": "Lidl",
+   "name": "Hamburger vom Rind XXL",
+   "brand": "Metzgerfrisch",
+   "desc": "Gewürzt. Je 800 g. Standardpackung: 500 g",
+   "price": 8.49,
+   "oldPrice": null,
+   "refPrice": 10.61,
+   "unit": "kg",
+   "from": "2026-12-22T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26161043/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉饼",
+    "p": 18,
+    "f": 18,
+    "c": 1,
+    "kcal": 238,
+    "pPct": 30,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26279168,
+   "store": "Lidl",
+   "name": "Himbeeren",
+   "brand": "",
+   "desc": "Ursprung: Marokko/Portugal Klasse I Je 125 g",
+   "price": 1.79,
+   "oldPrice": null,
+   "refPrice": 14.32,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26279168/images/default/0/medium.jpg",
+   "cats": [
+    "莓果"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "覆盆子",
+    "kcal": 52,
+    "sugar": 4.4,
+    "fiber": 6.5,
+    "vitc": 26,
+    "score": 8,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26276628,
    "store": "Lidl",
    "name": "Hähnchen Unterkeulen XXL",
    "brand": "Metzgerfrisch",
-   "desc": "HKL A. Je 1,5 kg; Standard packung: 600 g",
-   "price": 6.66,
+   "desc": "Je 1 kg",
+   "price": 3.99,
    "oldPrice": null,
-   "refPrice": 4.44,
+   "refPrice": 3.99,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26070313/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26276628/images/default/0/medium.jpg",
    "cats": [
     "鸡肉"
    ],
@@ -3665,19 +2306,19 @@
    }
   },
   {
-   "id": 26070333,
+   "id": 26158868,
    "store": "Lidl",
-   "name": "Hähnchen-Brustfilet XXL",
+   "name": "Hähnchen-Brustfilet",
    "brand": "Metzgerfrisch",
-   "desc": "Teilstücke. Je 2 kg",
-   "price": 16.49,
+   "desc": "Teilstücke. Je 600 g",
+   "price": 4.99,
    "oldPrice": null,
-   "refPrice": 8.24,
+   "refPrice": 8.32,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26070333/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26158868/images/default/0/medium.jpg",
    "cats": [
     "鸡肉"
    ],
@@ -3692,154 +2333,155 @@
    }
   },
   {
-   "id": 26070768,
+   "id": 26158938,
    "store": "Lidl",
-   "name": "Hähnchenbrust Buffet",
-   "brand": "Gutfried",
-   "desc": "Versch. Sorten. Gekühlt. Je 80 g",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 16.13,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26070768/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26070378,
-   "store": "Lidl",
-   "name": "Hähnchenflügel XXL",
+   "name": "Hähnchen-Oberkeulen",
    "brand": "Metzgerfrisch",
-   "desc": "HINWEIS: MIT LIDL PLUS APP Je 1,1 kg, Normalpreis: 5.49",
-   "price": 4.49,
+   "desc": "HINWEIS: MIT LIDL PLUS APP HKL A. Je 600 g Normalpreis: 3.49",
+   "price": 2.22,
    "oldPrice": null,
-   "refPrice": 4.08,
+   "refPrice": 3.7,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": true,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26070378/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26158938/images/default/0/medium.jpg",
    "cats": [
     "鸡肉"
    ],
    "nut": {
-    "label": "鸡翅",
+    "label": "鸡腿（带皮）",
     "p": 18,
-    "f": 15,
+    "f": 11,
     "c": 0,
-    "kcal": 207,
-    "pPct": 35,
+    "kcal": 171,
+    "pPct": 42,
     "grade": "C"
    }
   },
   {
-   "id": 26077013,
+   "id": 26160073,
    "store": "Lidl",
-   "name": "Lachs in Blätterteig",
-   "brand": "Deluxe",
-   "desc": "Versch. Sorten. Tiefgefroren. Je 700 g",
-   "price": 7.99,
+   "name": "Hähnchen-Raclette XXL",
+   "brand": "Metzgerfrisch",
+   "desc": "Gekühlt. Je 800 g",
+   "price": 7.49,
    "oldPrice": null,
-   "refPrice": 11.41,
+   "refPrice": 9.36,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26077013/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160073/images/default/0/medium.jpg",
    "cats": [
-    "鱼肉"
+    "鸡肉"
    ],
    "nut": {
-    "label": "裹粉鱼 / 炸鱼柳",
-    "p": 12,
-    "f": 9,
-    "c": 18,
-    "kcal": 201,
-    "pPct": 24,
+    "label": "鸡肉（一般）",
+    "p": 19,
+    "f": 10,
+    "c": 0,
+    "kcal": 166,
+    "pPct": 46,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26161003,
+   "store": "Lidl",
+   "name": "Hähnchen-Schnitte Cordon Bleu XXL",
+   "brand": "Metzgerfrisch",
+   "desc": "Je 750 g",
+   "price": 4.99,
+   "oldPrice": null,
+   "refPrice": 6.65,
+   "unit": "kg",
+   "from": "2026-12-22T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26161003/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "裹粉鸡排 / 炸鸡块",
+    "p": 14,
+    "f": 12,
+    "c": 14,
+    "kcal": 220,
+    "pPct": 25,
     "grade": "E"
    }
   },
   {
-   "id": 26077068,
+   "id": 26160998,
    "store": "Lidl",
-   "name": "Lachsfilet",
-   "brand": "Deluxe",
-   "desc": "ASC Isländisches Versch. Sorten. Tiefgefroren. Je 300 g.",
-   "price": 5.99,
+   "name": "Hähnchenschenkel XXL",
+   "brand": "Metzgerfrisch",
+   "desc": "Mit Rückenstück. HKL A. Je 2,5 kg. Standardpackung: 1,1 kg",
+   "price": 8.49,
    "oldPrice": null,
-   "refPrice": 19.97,
+   "refPrice": 3.4,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-22T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26077068/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160998/images/default/0/medium.jpg",
    "cats": [
-    "鱼肉"
+    "鸡肉"
    ],
    "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
+    "label": "鸡腿（带皮）",
+    "p": 18,
+    "f": 11,
     "c": 0,
-    "kcal": 197,
-    "pPct": 41,
+    "kcal": 171,
+    "pPct": 42,
     "grade": "C"
    }
   },
   {
-   "id": 26070188,
+   "id": 26281358,
    "store": "Lidl",
-   "name": "Lachsseite",
+   "name": "Kulturchampignons",
    "brand": "",
-   "desc": "Norwegische Mit Haut. Aufgetaut. Ca. 1 kg",
-   "price": 13.29,
+   "desc": "Weiße Kulturchampignons Ursprung: Deutschland/Polen/Niederlande Klasse I Je 400 g",
+   "price": 1.99,
    "oldPrice": null,
-   "refPrice": 13.29,
+   "refPrice": 4.97,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26070188/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26281358/images/default/0/medium.jpg",
    "cats": [
-    "鱼肉"
+    "蔬菜"
    ],
    "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
+    "scale": "produce",
+    "label": "蘑菇",
+    "kcal": 22,
+    "sugar": 2.0,
+    "fiber": 1.0,
+    "vitc": 2,
+    "score": 7,
+    "grade": "B"
    }
   },
   {
-   "id": 26074873,
+   "id": 26276448,
    "store": "Lidl",
-   "name": "Lammfilets",
+   "name": "Lammlachse",
    "brand": "Deluxe",
-   "desc": "Vom Merino-Lamm. Gekühlt. Ca. 372 g",
-   "price": 13.39,
+   "desc": "In Gewürzmarina de. Ca. 233 g, . 233g",
+   "price": 6.99,
    "oldPrice": null,
-   "refPrice": 35.99,
+   "refPrice": 30.0,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26074873/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26276448/images/default/0/medium.jpg",
    "cats": [
     "羊肉"
    ],
@@ -3854,19 +2496,128 @@
    }
   },
   {
-   "id": 26167278,
+   "id": 26158783,
+   "store": "Lidl",
+   "name": "Lammlachse",
+   "brand": "Deluxe",
+   "desc": "Vom australischen Merino-Lamm. Ca. 243 g",
+   "price": 8.99,
+   "oldPrice": null,
+   "refPrice": 37.0,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26158783/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "羊里脊 / 羊背",
+    "p": 20,
+    "f": 5,
+    "c": 0,
+    "kcal": 125,
+    "pPct": 64,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26165463,
+   "store": "Lidl",
+   "name": "London Dry Gin Mandarine",
+   "brand": "Hampstead",
+   "desc": "Deutschland  40,0 % vol Je 0,7 l",
+   "price": 9.99,
+   "oldPrice": null,
+   "refPrice": 14.27,
+   "unit": "l",
+   "from": "2026-12-12T23:00:00Z",
+   "to": "2026-12-26T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26165463/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橘子 / 克莱门氏小柑橘",
+    "kcal": 47,
+    "sugar": 9.2,
+    "fiber": 1.7,
+    "vitc": 49,
+    "score": 6,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26158963,
+   "store": "Lidl",
+   "name": "Norwegische Lachsseite",
+   "brand": "",
+   "desc": "Mit Haut. Aufgetaut. Ca. 1 kg 1 kg",
+   "price": 12.99,
+   "oldPrice": null,
+   "refPrice": 12.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26158963/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26276478,
+   "store": "Lidl",
+   "name": "Norwegisches Lachsfilet",
+   "brand": "Fischerstolz",
+   "desc": "Portionen Mit Haut. Je 8x 125 g, 1kg",
+   "price": 15.99,
+   "oldPrice": null,
+   "refPrice": 15.99,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26276478/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26279888,
    "store": "Lidl",
    "name": "Orangen",
    "brand": "",
-   "desc": "Ursprung: Spanien Klasse I Je 2 kg",
-   "price": 1.99,
+   "desc": "Ursprung: Spanien/Italien Klasse I Je 2 kg",
+   "price": 1.88,
    "oldPrice": null,
-   "refPrice": 0.99,
+   "refPrice": 0.94,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-22T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26167278/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26279888/images/default/0/medium.jpg",
    "cats": [
     "橘子"
    ],
@@ -3909,56 +2660,56 @@
    }
   },
   {
-   "id": 26167683,
+   "id": 26276543,
    "store": "Lidl",
-   "name": "Rinder-Cevapcici XXL",
+   "name": "Rinderhackfleisch",
    "brand": "Metzgerfrisch",
-   "desc": "Je 800 g",
-   "price": 8.99,
+   "desc": "Je 500 g",
+   "price": 4.69,
    "oldPrice": null,
-   "refPrice": 11.24,
+   "refPrice": 9.38,
    "unit": "kg",
-   "from": "2026-12-16T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26167683/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26276543/images/default/0/medium.jpg",
    "cats": [
     "牛肉"
    ],
    "nut": {
-    "label": "牛肉肠（Cevapcici）",
-    "p": 17,
-    "f": 20,
-    "c": 2,
-    "kcal": 256,
-    "pPct": 27,
-    "grade": "E"
+    "label": "牛肉馅",
+    "p": 20,
+    "f": 15,
+    "c": 0,
+    "kcal": 215,
+    "pPct": 37,
+    "grade": "C"
    }
   },
   {
-   "id": 26070228,
+   "id": 26276583,
    "store": "Lidl",
-   "name": "Rinder-Minutensteaks",
-   "brand": "Metzgerfrisch",
-   "desc": "HINWEIS: MIT LIDL PLUS APP Vom Jungbullen. Küchenfertig. Je 320 g; Normalpreis: 5.99",
-   "price": 4.99,
+   "name": "Rindersteak mariniert",
+   "brand": "",
+   "desc": "HINWEIS: MIT LIDL PLUS APP Südamerikanisches, Mariniert. Ca. 285–500 g, Normalpreis: 17.49/kg, 285 g",
+   "price": 3.99,
    "oldPrice": null,
-   "refPrice": 15.59,
+   "refPrice": 14.0,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": true,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26070228/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26276583/images/default/0/medium.jpg",
    "cats": [
     "牛肉"
    ],
    "nut": {
-    "label": "牛肉（一般）",
+    "label": "腌制牛排",
     "p": 20,
-    "f": 10,
-    "c": 0,
-    "kcal": 170,
-    "pPct": 47,
+    "f": 8,
+    "c": 2,
+    "kcal": 160,
+    "pPct": 50,
     "grade": "B"
    }
   },
@@ -3990,807 +2741,100 @@
    }
   },
   {
-   "id": 26071683,
+   "id": 26160003,
    "store": "Lidl",
-   "name": "SX PLUS Dübel-Set",
-   "brand": "Fischer Werkzeug",
-   "desc": "Details im Prospekt",
-   "price": 4.99,
+   "name": "Sahne-Heringsfilets XXL",
+   "brand": "Nadler",
+   "desc": "Versch. Sorten. Gekühlt. Je 500 g",
+   "price": 2.79,
    "oldPrice": null,
-   "refPrice": 0.03,
-   "unit": "Stk",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "refPrice": 5.58,
+   "unit": "kg",
+   "from": "2026-12-22T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26071683/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26160003/images/default/0/medium.jpg",
    "cats": [
     "鱼肉"
    ],
    "nut": {
-    "label": "鱼（一般）",
+    "label": "鲭鱼 / 鲱鱼",
     "p": 18,
-    "f": 5,
-    "c": 0,
-    "kcal": 117,
-    "pPct": 62,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26067888,
-   "store": "Lidl",
-   "name": "Wildlachsfilet",
-   "brand": "Deluxe",
-   "desc": "MSC­  Versch. Sorten. Tiefgefroren. Je 700 g",
-   "price": 7.99,
-   "oldPrice": null,
-   "refPrice": 11.41,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26067888/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "野生三文鱼",
-    "p": 22,
-    "f": 5,
-    "c": 0,
-    "kcal": 133,
-    "pPct": 66,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26070153,
-   "store": "Lidl",
-   "name": "XXL Rinderhackfleisch",
-   "brand": "Metzgerfrisch",
-   "desc": "Je 1 kg",
-   "price": 8.99,
-   "oldPrice": null,
-   "refPrice": 8.99,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26070153/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "牛肉馅",
-    "p": 20,
     "f": 15,
     "c": 0,
-    "kcal": 215,
-    "pPct": 37,
+    "kcal": 207,
+    "pPct": 35,
     "grade": "C"
    }
   },
   {
-   "id": 26127538,
-   "store": "REWE",
-   "name": "Bio Clementinen",
-   "brand": "Rewe Bio",
-   "desc": "Sorte: siehe Etikett, Kl. I, je 1-kg-Netz",
-   "price": 2.89,
+   "id": 26275843,
+   "store": "Lidl",
+   "name": "Steinofenpizza",
+   "brand": "Gustavo Gusto",
+   "desc": "HINWEIS: MIT LIDL PLUS APP 3.49 €  Versch. Sorten. Tiefgefroren. Je 460/410/ 480 g",
+   "price": 3.69,
    "oldPrice": null,
-   "refPrice": 2.89,
+   "refPrice": 8.02,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26127538/images/default/0/medium.jpg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": true,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26275843/images/default/0/medium.jpg",
    "cats": [
-    "橘子"
+    "披萨"
    ],
    "nut": {
-    "scale": "produce",
-    "label": "橘子 / 克莱门氏小柑橘",
-    "kcal": 47,
-    "sugar": 9.2,
-    "fiber": 1.7,
-    "vitc": 49,
-    "score": 6,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26133513,
-   "store": "REWE",
-   "name": "Bio Hähnchenschenkel",
-   "brand": "",
-   "desc": "natur, Hkl. A, je 100 g",
-   "price": 1.19,
-   "oldPrice": null,
-   "refPrice": 11.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26133513/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡腿（带皮）",
-    "p": 18,
+    "label": "冷冻披萨（一般）",
+    "p": 10,
     "f": 11,
-    "c": 0,
-    "kcal": 171,
-    "pPct": 42,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26129958,
-   "store": "REWE",
-   "name": "Bio Kasseler-Lachsscheiben",
-   "brand": "Rewe Bio",
-   "desc": "vom Schwein, ohne Knochen, SB-verpackt, je 1 kg Naturland",
-   "price": 24.99,
-   "oldPrice": null,
-   "refPrice": 24.99,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26129958/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26157448,
-   "store": "REWE",
-   "name": "Bio Lachs Filets  gefroren",
-   "brand": "Followfood",
-   "desc": "tiefgefroren, je 200-g-Pckg.",
-   "price": 7.99,
-   "oldPrice": null,
-   "refPrice": 39.95,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26157448/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26126863,
-   "store": "REWE",
-   "name": "Bio-Lachs Filets tiefkühlt",
-   "brand": "Followfood",
-   "desc": "je 200-g-Pckg.",
-   "price": 7.99,
-   "oldPrice": null,
-   "refPrice": 39.95,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26126863/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26130733,
-   "store": "REWE",
-   "name": "Cambozola",
-   "brand": "Käserei Champignon",
-   "desc": "oder Rougette Weichkäse, versch. Sorten, je 100 g",
-   "price": 1.79,
-   "oldPrice": null,
-   "refPrice": 17.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26130733/images/default/0/medium.jpg",
-   "cats": [
-    "蔬菜"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "蔬菜（一般）",
-    "kcal": 30,
-    "sugar": 3,
-    "fiber": 2,
-    "vitc": 15,
-    "score": 9,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26135368,
-   "store": "REWE",
-   "name": "Camembert",
-   "brand": "Käserei Champignon",
-   "desc": "oder Rougette Weichkäse, versch. Sorten, je 100 g",
-   "price": 1.79,
-   "oldPrice": null,
-   "refPrice": 17.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26135368/images/default/0/medium.jpg",
-   "cats": [
-    "蔬菜"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "蔬菜（一般）",
-    "kcal": 30,
-    "sugar": 3,
-    "fiber": 2,
-    "vitc": 15,
-    "score": 9,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26131268,
-   "store": "REWE",
-   "name": "Chili-Garnelen",
-   "brand": "Vinzenzmurr",
-   "desc": "in einer fein pikanten Chili-Sauce, hausgemacht 100 g",
-   "price": 3.49,
-   "oldPrice": null,
-   "refPrice": 34.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26131268/images/default/0/medium.jpg",
-   "cats": [
-    "蔬菜"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "辣椒",
-    "kcal": 40,
-    "sugar": 5.1,
-    "fiber": 1.5,
-    "vitc": 144,
-    "score": 8,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26127563,
-   "store": "REWE",
-   "name": "Freiland Hähnchen-Brustfilet",
-   "brand": "Nature & Respect",
-   "desc": "Teilstück, SB-verpackt, je 1 kg",
-   "price": 17.99,
-   "oldPrice": null,
-   "refPrice": 17.99,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26127563/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26133833,
-   "store": "REWE",
-   "name": "Hähnchen in Aspik",
-   "brand": "Metten",
-   "desc": "versch. Sorten, je 100 g",
-   "price": 1.39,
-   "oldPrice": null,
-   "refPrice": 13.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26133833/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡肉（一般）",
-    "p": 19,
-    "f": 10,
-    "c": 0,
-    "kcal": 166,
-    "pPct": 46,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26118778,
-   "store": "REWE",
-   "name": "Hähnchen-Minutenschnitzel",
-   "brand": "Rewe Regional",
-   "desc": "natur oder mariniert, je 400-g-Pckg.",
-   "price": 4.99,
-   "oldPrice": null,
-   "refPrice": 12.47,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118778/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26131223,
-   "store": "REWE",
-   "name": "Hähnchenbrustfilet",
-   "brand": "Vinzenzmurr",
-   "desc": "zart und saftig, natur 100 g",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 12.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26131223/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
-    "c": 0,
-    "kcal": 106,
-    "pPct": 87,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26127768,
-   "store": "REWE",
-   "name": "Hähnchenschnitten Cordon bleu XXL",
-   "brand": "",
-   "desc": "je 750-g-Pckg.",
-   "price": 5.99,
-   "oldPrice": null,
-   "refPrice": 7.99,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26127768/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "裹粉鸡排 / 炸鸡块",
-    "p": 14,
-    "f": 12,
-    "c": 14,
-    "kcal": 220,
-    "pPct": 25,
+    "c": 28,
+    "kcal": 251,
+    "pPct": 16,
     "grade": "E"
    }
   },
   {
-   "id": 26133533,
-   "store": "REWE",
-   "name": "Hähnchensteaks Pollo Fino",
-   "brand": "",
-   "desc": "vom Oberschenkel, ohne Knochen, natur oder mariniert, je 100 g",
-   "price": 1.19,
+   "id": 26168178,
+   "store": "Lidl",
+   "name": "Thunfischfilets",
+   "brand": "Nixe",
+   "desc": "HINWEIS: MIT LIDL PLUS APP Versch. Sorten. Je 185/195 g Abtropfgewicht (Sorte Thunfischfilets im eigenen Saft): 150 g Normalpreis: 1.29",
+   "price": 0.99,
    "oldPrice": null,
-   "refPrice": 11.9,
+   "refPrice": 5.08,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26133533/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "腌制鸡排",
-    "p": 20,
-    "f": 4,
-    "c": 3,
-    "kcal": 128,
-    "pPct": 62,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26139983,
-   "store": "REWE",
-   "name": "Kodiak Wildlachs",
-   "brand": "Krone Fisch",
-   "desc": "je 80-g-Pckg. oder Räucher-Lachs je 150-g-Pckg.",
-   "price": 3.99,
-   "oldPrice": null,
-   "refPrice": 49.88,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26139983/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "野生三文鱼",
-    "p": 22,
-    "f": 5,
-    "c": 0,
-    "kcal": 133,
-    "pPct": 66,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26150133,
-   "store": "REWE",
-   "name": "Kodiak Wildlachs",
-   "brand": "Rewe Feine Welt",
-   "desc": "oder Graved Wildlachs je 100-g-Pckg.",
-   "price": 4.89,
-   "oldPrice": null,
-   "refPrice": 48.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26150133/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "野生三文鱼",
-    "p": 22,
-    "f": 5,
-    "c": 0,
-    "kcal": 133,
-    "pPct": 66,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26130278,
-   "store": "REWE",
-   "name": "Lachssteak",
-   "brand": "",
-   "desc": "ideal zum Braten und Grillen, je 100 g",
-   "price": 2.29,
-   "oldPrice": null,
-   "refPrice": 22.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26130278/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "三文鱼（养殖）",
-    "p": 20,
-    "f": 13,
-    "c": 0,
-    "kcal": 197,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26131418,
-   "store": "REWE",
-   "name": "Lamm-Hüfte",
-   "brand": "",
-   "desc": "natur oder mariniert, je 100 g",
-   "price": 2.49,
-   "oldPrice": null,
-   "refPrice": 24.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26131418/images/default/0/medium.jpg",
-   "cats": [
-    "羊肉"
-   ],
-   "nut": {
-    "label": "羊肉（一般）",
-    "p": 18,
-    "f": 15,
-    "c": 0,
-    "kcal": 207,
-    "pPct": 35,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26131553,
-   "store": "REWE",
-   "name": "Lamm-Lachse",
-   "brand": "",
-   "desc": "gefroren/getaut, natur oder mariniert, je 100 g",
-   "price": 2.99,
-   "oldPrice": null,
-   "refPrice": 29.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26131553/images/default/0/medium.jpg",
-   "cats": [
-    "羊肉"
-   ],
-   "nut": {
-    "label": "羊里脊 / 羊背",
-    "p": 20,
-    "f": 5,
-    "c": 0,
-    "kcal": 125,
-    "pPct": 64,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26150123,
-   "store": "REWE",
-   "name": "Lammhaxe in Rotweinsauce",
-   "brand": "Rewe Feine Welt",
-   "desc": "je 450-g-Pckg.",
-   "price": 6.99,
-   "oldPrice": null,
-   "refPrice": 15.53,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26150123/images/default/0/medium.jpg",
-   "cats": [
-    "羊肉"
-   ],
-   "nut": {
-    "label": "羊肉（一般）",
-    "p": 18,
-    "f": 15,
-    "c": 0,
-    "kcal": 207,
-    "pPct": 35,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26139623,
-   "store": "REWE",
-   "name": "Low Carb Proteinriegel",
-   "brand": "Power System",
-   "desc": "versch. Sorten, je 40-g-Pckg.",
-   "price": 1.29,
-   "oldPrice": null,
-   "refPrice": 32.25,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26139623/images/default/0/medium.jpg",
+   "from": "2026-12-22T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": true,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26168178/images/default/0/medium.jpg",
    "cats": [
     "高蛋白"
    ],
    "nut": {
-    "label": "蛋白棒",
-    "p": 33,
-    "f": 14,
-    "c": 33,
-    "kcal": 390,
-    "pPct": 34,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26125053,
-   "store": "REWE",
-   "name": "Mais Hähnchen Schnitzel",
-   "brand": "Rewe Feine Welt",
-   "desc": "SB-verpackt, je 1 kg",
-   "price": 17.9,
-   "oldPrice": null,
-   "refPrice": 17.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26125053/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "鸡胸肉",
-    "p": 23,
-    "f": 1.5,
+    "label": "金枪鱼罐头（水浸 / 原汁）",
+    "p": 26,
+    "f": 1,
     "c": 0,
-    "kcal": 106,
-    "pPct": 87,
+    "kcal": 113,
+    "pPct": 92,
     "grade": "A"
    }
   },
   {
-   "id": 26123233,
+   "id": 26243183,
    "store": "REWE",
-   "name": "Prinzessbohnen",
-   "brand": "Rewe Beste Wahl",
-   "desc": "Ursprung: siehe Etikett, Kl. I, je 200-g-Pckg.",
+   "name": "Bio Orangen",
+   "brand": "Rewe Bio",
+   "desc": "Sorte: siehe Etikett, Kl. I, je 1-kg-Netz",
    "price": 1.99,
    "oldPrice": null,
-   "refPrice": 9.95,
+   "refPrice": 1.99,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26123233/images/default/0/medium.jpg",
-   "cats": [
-    "蔬菜"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "四季豆",
-    "kcal": 31,
-    "sugar": 3.3,
-    "fiber": 2.7,
-    "vitc": 12,
-    "score": 8,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26139603,
-   "store": "REWE",
-   "name": "Protein Powder Vegan",
-   "brand": "KoRo",
-   "desc": "versch. Sorten, je 300-g-Dose",
-   "price": 8.99,
-   "oldPrice": null,
-   "refPrice": 29.97,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26139603/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "高蛋白食品（一般）",
-    "p": 15,
-    "f": 5,
-    "c": 10,
-    "kcal": 145,
-    "pPct": 41,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26140488,
-   "store": "REWE",
-   "name": "Proteinriegel",
-   "brand": "Fayn",
-   "desc": "versch. Sorten, je 45-g-Riegel",
-   "price": 1.99,
-   "oldPrice": null,
-   "refPrice": 44.22,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26140488/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "蛋白棒",
-    "p": 33,
-    "f": 14,
-    "c": 33,
-    "kcal": 390,
-    "pPct": 34,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26139613,
-   "store": "REWE",
-   "name": "Proteinriegel Oreo",
-   "brand": "Grenade",
-   "desc": "versch. Sorten, je 35-g-Riegel",
-   "price": 1.59,
-   "oldPrice": null,
-   "refPrice": 45.43,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26139613/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "蛋白棒",
-    "p": 33,
-    "f": 14,
-    "c": 33,
-    "kcal": 390,
-    "pPct": 34,
-    "grade": "C"
-   }
-  },
-  {
-   "id": 26122653,
-   "store": "REWE",
-   "name": "Riesenorangen",
-   "brand": "Rewe Beste Wahl",
-   "desc": "Sorte: siehe Etikett, Kl. I, je 2,5-kg-Netz",
-   "price": 3.99,
-   "oldPrice": null,
-   "refPrice": 1.6,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26122653/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26243183/images/default/0/medium.jpg",
    "cats": [
     "橘子"
    ],
@@ -4806,127 +2850,236 @@
    }
   },
   {
-   "id": 26127693,
+   "id": 26238018,
    "store": "REWE",
-   "name": "Rinder Beef Balls",
-   "brand": "Willms",
-   "desc": "je 400-g-Pckg.",
-   "price": 4.99,
-   "oldPrice": null,
-   "refPrice": 12.47,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26127693/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "牛肉（一般）",
-    "p": 20,
-    "f": 10,
-    "c": 0,
-    "kcal": 170,
-    "pPct": 47,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26128103,
-   "store": "REWE",
-   "name": "Rinder Brust",
-   "brand": "Rewe Regional",
-   "desc": "ohne Knochen, SB-verpackt, je 1 kg",
-   "price": 17.9,
-   "oldPrice": null,
-   "refPrice": 17.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26128103/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "牛肉（一般）",
-    "p": 20,
-    "f": 10,
-    "c": 0,
-    "kcal": 170,
-    "pPct": 47,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26128088,
-   "store": "REWE",
-   "name": "Rinder Hackfleisch",
-   "brand": "Rewe Regional",
-   "desc": "je 250-g-Pckg.",
+   "name": "Chili-Garnelen",
+   "brand": "",
+   "desc": "in einer fein pikanten Chili-Sauce, hausgemacht 100 g",
    "price": 3.49,
    "oldPrice": null,
-   "refPrice": 13.96,
+   "refPrice": 34.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26128088/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26238018/images/default/0/medium.jpg",
    "cats": [
-    "牛肉"
+    "蔬菜"
    ],
    "nut": {
-    "label": "牛肉馅",
-    "p": 20,
-    "f": 15,
-    "c": 0,
-    "kcal": 215,
-    "pPct": 37,
-    "grade": "C"
+    "scale": "produce",
+    "label": "辣椒",
+    "kcal": 40,
+    "sugar": 5.1,
+    "fiber": 1.5,
+    "vitc": 144,
+    "score": 8,
+    "grade": "B"
    }
   },
   {
-   "id": 26133478,
+   "id": 26236153,
    "store": "REWE",
-   "name": "Rinder-Roastbeef",
+   "name": "Dorade Royale",
    "brand": "",
-   "desc": "am Stück oder in Scheiben, je 100 g",
-   "price": 2.99,
+   "desc": "festes, weißes, sehr schmackhaftes Fleisch, ideal zum Braten oder Grillen, je 100 g",
+   "price": 1.59,
    "oldPrice": null,
-   "refPrice": 29.9,
+   "refPrice": 15.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26133478/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236153/images/default/0/medium.jpg",
    "cats": [
-    "牛肉"
+    "鱼肉"
    ],
    "nut": {
-    "label": "臀肉 / 里脊 / 烤牛肉",
-    "p": 22,
-    "f": 5,
+    "label": "海鲷 / 鲈鱼",
+    "p": 19,
+    "f": 4,
     "c": 0,
-    "kcal": 133,
-    "pPct": 66,
+    "kcal": 112,
+    "pPct": 68,
     "grade": "A"
    }
   },
   {
-   "id": 26123118,
+   "id": 26243153,
    "store": "REWE",
-   "name": "Rinder-Roulade",
+   "name": "Hähnchen Raclettefleisch",
    "brand": "",
-   "desc": "Rinder-Braten oder Rinder-Gulasch aus der Keule, je 100 g",
-   "price": 1.79,
+   "desc": "oder Puten-Raclettefleisch je 100 g",
+   "price": 1.49,
    "oldPrice": null,
-   "refPrice": 17.9,
+   "refPrice": 14.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26123118/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26243153/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡肉（一般）",
+    "p": 19,
+    "f": 10,
+    "c": 0,
+    "kcal": 166,
+    "pPct": 46,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26236913,
+   "store": "REWE",
+   "name": "Hähnchen-Brustfilet",
+   "brand": "",
+   "desc": "je 100 g",
+   "price": 1.49,
+   "oldPrice": null,
+   "refPrice": 14.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236913/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26238448,
+   "store": "REWE",
+   "name": "Hähnchen-Brustfilet XXL",
+   "brand": "Burgland",
+   "desc": "Teilstück, je 1000-g-Pckg.",
+   "price": 9.99,
+   "oldPrice": null,
+   "refPrice": 9.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26238448/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26210598,
+   "store": "REWE",
+   "name": "Hähnchen-Filetstreifen",
+   "brand": "Bernard Matthews",
+   "desc": "Klassik, je 125-g-Pckg. oder Hähnchenbrust Filetstücke je 150-g-Pckg.",
+   "price": 2.29,
+   "oldPrice": null,
+   "refPrice": 18.32,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26210598/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26239038,
+   "store": "REWE",
+   "name": "Hähnchen-Filetstreifen Klassik",
+   "brand": "Bernard Matthews",
+   "desc": "je 125-g-Pckg. oder Hähnchenbrust Filetstücke je 150-g-Pckg.",
+   "price": 2.29,
+   "oldPrice": null,
+   "refPrice": 18.32,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26239038/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26237763,
+   "store": "REWE",
+   "name": "Hähnchenbrustfilet",
+   "brand": "Vinzenzmurr",
+   "desc": "zart und saftig, natur 100 g",
+   "price": 1.29,
+   "oldPrice": null,
+   "refPrice": 12.9,
+   "unit": "kg",
+   "from": "2026-12-21T23:00:00Z",
+   "to": "2026-12-22T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26237763/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26238538,
+   "store": "REWE",
+   "name": "Irische Rinderrouladen",
+   "brand": "Metzgerei Black Premium",
+   "desc": "aus der Oberschale, je 100 g",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 19.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26238538/images/default/0/medium.jpg",
    "cats": [
     "牛肉"
    ],
@@ -4941,100 +3094,19 @@
    }
   },
   {
-   "id": 26118748,
+   "id": 26236188,
    "store": "REWE",
-   "name": "Rinder-Rouladen",
+   "name": "Kabeljau-Rückenfilet",
    "brand": "",
-   "desc": "Rinder-Braten oder Rinder-Gulasch aus der Keule, je 100 g",
-   "price": 1.79,
+   "desc": "praktisch grätenfrei, je 100 g",
+   "price": 3.79,
    "oldPrice": null,
-   "refPrice": 17.9,
+   "refPrice": 37.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26118748/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉"
-   ],
-   "nut": {
-    "label": "后腿瘦肉（炖 / 卷 / 丁）",
-    "p": 21,
-    "f": 4,
-    "c": 0,
-    "kcal": 120,
-    "pPct": 70,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26153943,
-   "store": "REWE",
-   "name": "Ristorante Pizza",
-   "brand": "Dr. Oetker",
-   "desc": "Salame tiefgefroren, je 320-g-Pckg. oder Ristorante Pizza Spinaci tiefgefroren, je 390-g-Pckg.",
-   "price": 1.77,
-   "oldPrice": null,
-   "refPrice": 5.53,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26153943/images/default/0/medium.jpg",
-   "cats": [
-    "披萨"
-   ],
-   "nut": {
-    "label": "冷冻披萨（一般）",
-    "p": 10,
-    "f": 11,
-    "c": 28,
-    "kcal": 251,
-    "pPct": 16,
-    "grade": "E"
-   }
-  },
-  {
-   "id": 26143563,
-   "store": "REWE",
-   "name": "Ristorante Pizza Salame",
-   "brand": "Dr. Oetker",
-   "desc": "tiefgefroren, je 320-g-Pckg. oder Ristorante Pizza Spinaci tiefgefroren, je 390-g-Pckg.",
-   "price": 1.77,
-   "oldPrice": null,
-   "refPrice": 5.53,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26143563/images/default/0/medium.jpg",
-   "cats": [
-    "披萨"
-   ],
-   "nut": {
-    "label": "肉类披萨",
-    "p": 10,
-    "f": 12,
-    "c": 27,
-    "kcal": 256,
-    "pPct": 16,
-    "grade": "E"
-   }
-  },
-  {
-   "id": 26138713,
-   "store": "REWE",
-   "name": "Rotbarsch-Filet",
-   "brand": "",
-   "desc": "sehr zart, ideal zum Braten und Dünsten, aus MSC-zertifiziertem Fischfang, www.msc.org (MSC-C-52510 Zertifizierungsnummer für die REWE Fischtheken), je 100 g",
-   "price": 2.19,
-   "oldPrice": null,
-   "refPrice": 21.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26138713/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236188/images/default/0/medium.jpg",
    "cats": [
     "鱼肉"
    ],
@@ -5049,73 +3121,19 @@
    }
   },
   {
-   "id": 26130318,
+   "id": 26239028,
    "store": "REWE",
-   "name": "Saibling",
-   "brand": "",
-   "desc": "ganz, ausgenommen, je 100 g",
-   "price": 1.79,
+   "name": "Lachsfilet",
+   "brand": "Deutsche See",
+   "desc": "mit Haut, praktisch grätenfrei, je 250-g-Schale",
+   "price": 4.99,
    "oldPrice": null,
-   "refPrice": 17.9,
+   "refPrice": 19.96,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26130318/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "鳟鱼",
-    "p": 20,
-    "f": 3.5,
-    "c": 0,
-    "kcal": 112,
-    "pPct": 72,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26154488,
-   "store": "REWE",
-   "name": "Saiblinge",
-   "brand": "",
-   "desc": "ganz, ausgenommen, je 100 g",
-   "price": 1.79,
-   "oldPrice": null,
-   "refPrice": 17.9,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26154488/images/default/0/medium.jpg",
-   "cats": [
-    "鱼肉"
-   ],
-   "nut": {
-    "label": "鳟鱼",
-    "p": 20,
-    "f": 3.5,
-    "c": 0,
-    "kcal": 112,
-    "pPct": 72,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26131493,
-   "store": "REWE",
-   "name": "Schweine-Lachsbraten",
-   "brand": "",
-   "desc": "ohne Knochen, je 100 g",
-   "price": 0.88,
-   "oldPrice": null,
-   "refPrice": 8.8,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26131493/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26239028/images/default/0/medium.jpg",
    "cats": [
     "鱼肉"
    ],
@@ -5130,19 +3148,641 @@
    }
   },
   {
-   "id": 26139383,
+   "id": 26214128,
    "store": "REWE",
-   "name": "Thunfisch",
-   "brand": "Deutsche See",
-   "desc": "in nativem Olivenöl extra, 130-g-Abtropfgew., je 185-g-Dosen-Pckg. oder Thunfisch in Aufguss, 140-g-Abtropfgew., je 185-g-Dosen-Pckg.",
+   "name": "Lachsfilet",
+   "brand": "",
+   "desc": "mit Haut, aus Aquakultur Norwegens, natur oder mariniert, je 100 g",
+   "price": 2.29,
+   "oldPrice": null,
+   "refPrice": 22.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26214128/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26238983,
+   "store": "REWE",
+   "name": "Lachsfilets",
+   "brand": "Costa",
+   "desc": "portioniert, tiefgefroren, je 420-g-Pckg.",
+   "price": 12.99,
+   "oldPrice": null,
+   "refPrice": 30.93,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26238983/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26236133,
+   "store": "REWE",
+   "name": "Lachsfilets",
+   "brand": "",
+   "desc": "mit Haut, aus Aquakultur Norwegens, natur oder mariniert, je 100 g",
+   "price": 2.29,
+   "oldPrice": null,
+   "refPrice": 22.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236133/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26236173,
+   "store": "REWE",
+   "name": "Lachsforelle",
+   "brand": "",
+   "desc": "rotfleischig, ideal zum Braten und Garen in Folie, je 100 g",
+   "price": 1.39,
+   "oldPrice": null,
+   "refPrice": 13.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236173/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "鳟鱼",
+    "p": 20,
+    "f": 3.5,
+    "c": 0,
+    "kcal": 112,
+    "pPct": 72,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26236838,
+   "store": "REWE",
+   "name": "Lamm Kotelett",
+   "brand": "",
+   "desc": "natur, je 100 g",
    "price": 1.99,
    "oldPrice": null,
-   "refPrice": 15.31,
+   "refPrice": 19.9,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26139383/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236838/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "羊颈 / 羊排",
+    "p": 17,
+    "f": 20,
+    "c": 0,
+    "kcal": 248,
+    "pPct": 27,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26235548,
+   "store": "REWE",
+   "name": "Lamm-Keule",
+   "brand": "",
+   "desc": "mit Röhrenknochen, je 100 g",
+   "price": 1.29,
+   "oldPrice": null,
+   "refPrice": 12.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26235548/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "羊腿",
+    "p": 19,
+    "f": 10,
+    "c": 0,
+    "kcal": 166,
+    "pPct": 46,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26237588,
+   "store": "REWE",
+   "name": "Mais-Hähnchenschenkel",
+   "brand": "Rewe Feine Welt",
+   "desc": "Hkl. A, SB-verpackt, je 1 kg",
+   "price": 6.99,
+   "oldPrice": null,
+   "refPrice": 6.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26237588/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡腿（带皮）",
+    "p": 18,
+    "f": 11,
+    "c": 0,
+    "kcal": 171,
+    "pPct": 42,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26236888,
+   "store": "REWE",
+   "name": "Maishähnchen",
+   "brand": "Rewe Feine Welt",
+   "desc": "Hkl. A, SB-verpackt, je 1 kg",
+   "price": 6.99,
+   "oldPrice": null,
+   "refPrice": 6.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236888/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "整鸡",
+    "p": 19,
+    "f": 12,
+    "c": 0,
+    "kcal": 184,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26213458,
+   "store": "REWE",
+   "name": "Meine Lieblinge Lachs",
+   "brand": "Krone Fisch",
+   "desc": "je 100-g-Pckg. oder Wildlachs je 60-g-Pckg.",
+   "price": 3.29,
+   "oldPrice": null,
+   "refPrice": 32.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26213458/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26236998,
+   "store": "REWE",
+   "name": "Meine Lieblinge Wildlachs",
+   "brand": "Krone Fisch",
+   "desc": "je 60-g-Pckg. oder Lachs je 100-g-Pckg.",
+   "price": 3.29,
+   "oldPrice": null,
+   "refPrice": 54.83,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236998/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "野生三文鱼",
+    "p": 22,
+    "f": 5,
+    "c": 0,
+    "kcal": 133,
+    "pPct": 66,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26228308,
+   "store": "REWE",
+   "name": "Orangen",
+   "brand": "Rewe Beste Wahl",
+   "desc": "Sorte: siehe Etikett, Kl. I, je 1,5-kg-Netz",
+   "price": 2.49,
+   "oldPrice": null,
+   "refPrice": 1.66,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26228308/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橙子",
+    "kcal": 47,
+    "sugar": 9.4,
+    "fiber": 2.2,
+    "vitc": 53,
+    "score": 8,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26237708,
+   "store": "REWE",
+   "name": "Pizza Margherita",
+   "brand": "Rewe Back-Station",
+   "desc": "je St.",
+   "price": 0.79,
+   "oldPrice": null,
+   "refPrice": 0.79,
+   "unit": "Stk",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26237708/images/default/0/medium.jpg",
+   "cats": [
+    "披萨"
+   ],
+   "nut": {
+    "label": "玛格丽特披萨",
+    "p": 10,
+    "f": 9,
+    "c": 30,
+    "kcal": 241,
+    "pPct": 17,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26237273,
+   "store": "REWE",
+   "name": "Protein käse",
+   "brand": "Bergader",
+   "desc": "je 125-g-Pckg. oder der Kleine Runde je 150-g-Pckg.",
+   "price": 1.59,
+   "oldPrice": null,
+   "refPrice": 12.72,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26237273/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "高蛋白奶酪",
+    "p": 30,
+    "f": 10,
+    "c": 1,
+    "kcal": 214,
+    "pPct": 56,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26236848,
+   "store": "REWE",
+   "name": "Rinder-Filet",
+   "brand": "",
+   "desc": "gefroren/getaut, je 100 g",
+   "price": 4.99,
+   "oldPrice": null,
+   "refPrice": 49.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236848/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "臀肉 / 里脊 / 烤牛肉",
+    "p": 22,
+    "f": 5,
+    "c": 0,
+    "kcal": 133,
+    "pPct": 66,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26243333,
+   "store": "REWE",
+   "name": "Rinder-Raclettefleisch",
+   "brand": "",
+   "desc": "je 100 g",
+   "price": 2.49,
+   "oldPrice": null,
+   "refPrice": 24.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26243333/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉（一般）",
+    "p": 20,
+    "f": 10,
+    "c": 0,
+    "kcal": 170,
+    "pPct": 47,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26236853,
+   "store": "REWE",
+   "name": "Rinder-Rouladen",
+   "brand": "Metzgerei Black Premium",
+   "desc": "aus der Oberschale, je 100 g",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 19.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236853/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "后腿瘦肉（炖 / 卷 / 丁）",
+    "p": 21,
+    "f": 4,
+    "c": 0,
+    "kcal": 120,
+    "pPct": 70,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26237783,
+   "store": "REWE",
+   "name": "Rinderschlegelgulasch",
+   "brand": "Vinzenzmurr",
+   "desc": "besonders saftig 100 g",
+   "price": 2.09,
+   "oldPrice": null,
+   "refPrice": 20.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26237783/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "后腿瘦肉（炖 / 卷 / 丁）",
+    "p": 21,
+    "f": 4,
+    "c": 0,
+    "kcal": 120,
+    "pPct": 70,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26236598,
+   "store": "REWE",
+   "name": "Scheiben mit Skyr",
+   "brand": "Géramont",
+   "desc": "je 150-g-Pckg. oder Weichkäse je 200-g-Pckg.",
+   "price": 2.29,
+   "oldPrice": null,
+   "refPrice": 15.27,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236598/images/default/0/medium.jpg",
+   "cats": [
+    "Skyr"
+   ],
+   "nut": {
+    "label": "原味 Skyr",
+    "p": 11,
+    "f": 0.2,
+    "c": 4,
+    "kcal": 62,
+    "pPct": 71,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26213928,
+   "store": "REWE",
+   "name": "Seelachsfilet",
+   "brand": "",
+   "desc": "ideal zum Braten, je 100 g",
+   "price": 1.89,
+   "oldPrice": null,
+   "refPrice": 18.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26213928/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "白肉鱼（鳕鱼等）",
+    "p": 18,
+    "f": 1,
+    "c": 0,
+    "kcal": 81,
+    "pPct": 89,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26236203,
+   "store": "REWE",
+   "name": "Seelachsfilets",
+   "brand": "",
+   "desc": "ideal zum Braten, je 100 g",
+   "price": 1.89,
+   "oldPrice": null,
+   "refPrice": 18.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236203/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "白肉鱼（鳕鱼等）",
+    "p": 18,
+    "f": 1,
+    "c": 0,
+    "kcal": 81,
+    "pPct": 89,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26211028,
+   "store": "REWE",
+   "name": "Steinofen-Pizza",
+   "brand": "Original Wagner",
+   "desc": "Salami tiefgefroren, je 320-g-Pckg. oder Flammkuchen Elsässer Art tiefgefroren, je 300-g-Pckg.",
+   "price": 1.49,
+   "oldPrice": null,
+   "refPrice": 4.66,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26211028/images/default/0/medium.jpg",
+   "cats": [
+    "披萨"
+   ],
+   "nut": {
+    "label": "冷冻披萨（一般）",
+    "p": 10,
+    "f": 11,
+    "c": 28,
+    "kcal": 251,
+    "pPct": 16,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26238988,
+   "store": "REWE",
+   "name": "Steinofen-Pizza Salami",
+   "brand": "Original Wagner",
+   "desc": "tiefgefroren, je 320-g-Pckg. oder Flammkuchen Elsässer Art tiefgefroren, je 300-g-Pckg.",
+   "price": 1.49,
+   "oldPrice": null,
+   "refPrice": 4.66,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26238988/images/default/0/medium.jpg",
+   "cats": [
+    "披萨"
+   ],
+   "nut": {
+    "label": "肉类披萨",
+    "p": 10,
+    "f": 12,
+    "c": 27,
+    "kcal": 256,
+    "pPct": 16,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26236258,
+   "store": "REWE",
+   "name": "Stremellachs",
+   "brand": "",
+   "desc": "versch. Sorten, je 100 g",
+   "price": 3.69,
+   "oldPrice": null,
+   "refPrice": 36.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236258/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26245968,
+   "store": "REWE",
+   "name": "Thunfisch-Filets",
+   "brand": "Saupiquet",
+   "desc": "in Olivenöl, mit Zitrone und schwarzem Pfeffer, je 120-g-Dosen-Pckg. oder Thunfischfilets in Olivenöl, 104-g-Abtropfgew., je 160-g-Dosen-Pckg.",
+   "price": 2.49,
+   "oldPrice": null,
+   "refPrice": 20.75,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26245968/images/default/0/medium.jpg",
    "cats": [
     "高蛋白"
    ],
@@ -5157,57 +3797,30 @@
    }
   },
   {
-   "id": 26138753,
+   "id": 26236018,
    "store": "REWE",
-   "name": "Thunfisch-Loins",
-   "brand": "",
-   "desc": "festes dunkelrotes Fleisch, je 100 g",
-   "price": 3.39,
+   "name": "Thunfisch-Filets in Olivenöl",
+   "brand": "Saupiquet",
+   "desc": "104-g-Abtropfgew., je 160-g-Dosen-Pckg. oder Thunfischfilets in Olivenöl, mit Zitrone und schwarzem Pfeffer, je 120-g-Dosen-Pckg.",
+   "price": 2.49,
    "oldPrice": null,
-   "refPrice": 33.9,
+   "refPrice": 23.94,
    "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26138753/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26236018/images/default/0/medium.jpg",
    "cats": [
-    "鱼肉"
+    "高蛋白"
    ],
    "nut": {
-    "label": "金枪鱼",
-    "p": 23,
-    "f": 1,
+    "label": "金枪鱼罐头（油浸，沥干）",
+    "p": 25,
+    "f": 8,
     "c": 0,
-    "kcal": 101,
-    "pPct": 91,
-    "grade": "A"
-   }
-  },
-  {
-   "id": 26141078,
-   "store": "REWE",
-   "name": "XXL-Hähnchen-Schnitte Cordon Bleu",
-   "brand": "",
-   "desc": "je 750-g-Pckg.",
-   "price": 5.99,
-   "oldPrice": null,
-   "refPrice": 7.99,
-   "unit": "kg",
-   "from": "2026-12-13T23:00:00Z",
-   "to": "2026-12-19T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26141078/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "裹粉鸡排 / 炸鸡块",
-    "p": 14,
-    "f": 12,
-    "c": 14,
-    "kcal": 220,
-    "pPct": 25,
-    "grade": "E"
+    "kcal": 172,
+    "pPct": 58,
+    "grade": "B"
    }
   }
  ]
