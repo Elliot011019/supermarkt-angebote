@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T01:38:22+00:00",
+ "generated": "2026-12-21T01:47:03+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -1922,6 +1922,850 @@
    }
   },
   {
+   "id": 26284453,
+   "store": "Kaufland",
+   "name": "Backfisch mit Remoulade",
+   "brand": "Nordsee",
+   "desc": "oder Brezelbackfisch mit Remoulade oder Fischfrikadellen mit Ketchup, gekühlt je 184 - 225-g-Packg.",
+   "price": 2.49,
+   "oldPrice": null,
+   "refPrice": 11.07,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26284453/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "裹粉鱼 / 炸鱼柳",
+    "p": 12,
+    "f": 9,
+    "c": 18,
+    "kcal": 201,
+    "pPct": 24,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26284623,
+   "store": "Kaufland",
+   "name": "Bananen",
+   "brand": "Chiquita",
+   "desc": "Costa-rican./panam. je kg",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 1.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26284623/images/default/0/medium.jpg",
+   "cats": [
+    "香蕉"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "香蕉",
+    "kcal": 89,
+    "sugar": 12.2,
+    "fiber": 2.6,
+    "vitc": 8.7,
+    "score": 3,
+    "grade": "D"
+   }
+  },
+  {
+   "id": 26276733,
+   "store": "Kaufland",
+   "name": "Buschbohnen",
+   "brand": "",
+   "desc": "Marokk./ägypt. Kl. I je 500-g-Packg.",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 3.98,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26276733/images/default/0/medium.jpg",
+   "cats": [
+    "蔬菜"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "四季豆",
+    "kcal": 31,
+    "sugar": 3.3,
+    "fiber": 2.7,
+    "vitc": 12,
+    "score": 8,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26259318,
+   "store": "Kaufland",
+   "name": "Cambozola",
+   "brand": "Käserei Champignon",
+   "desc": "Montagnolo, Rougette oder Fiorella Di Tomino dtsch. Weichkäse, 68 - 70 % Fett i. Tr. je 100 g",
+   "price": 1.69,
+   "oldPrice": null,
+   "refPrice": 16.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26259318/images/default/0/medium.jpg",
+   "cats": [
+    "蔬菜"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "蔬菜（一般）",
+    "kcal": 30,
+    "sugar": 3,
+    "fiber": 2,
+    "vitc": 15,
+    "score": 9,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26284603,
+   "store": "Kaufland",
+   "name": "Clementinen",
+   "brand": "",
+   "desc": "Span. Clementinen Sorte laut Auszeichnung, Kl. I je 1,5-kg-Packg.",
+   "price": 2.99,
+   "oldPrice": null,
+   "refPrice": 1.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26284603/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橘子 / 克莱门氏小柑橘",
+    "kcal": 47,
+    "sugar": 9.2,
+    "fiber": 1.7,
+    "vitc": 49,
+    "score": 6,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26268848,
+   "store": "Kaufland",
+   "name": "Dorade Royal",
+   "brand": "K-Blue Bay",
+   "desc": "ausgenommen, mit Kopf, gekühlt z. B. 450-g-Packg.",
+   "price": 4.99,
+   "oldPrice": null,
+   "refPrice": 11.09,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26268848/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "海鲷 / 鲈鱼",
+    "p": 19,
+    "f": 4,
+    "c": 0,
+    "kcal": 112,
+    "pPct": 68,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26259493,
+   "store": "Kaufland",
+   "name": "Eismeerlachsforellenfilets",
+   "brand": "",
+   "desc": "mit Haut, praktisch grätenfrei, aus Aquakultur in Norwegen je 100 g",
+   "price": 2.69,
+   "oldPrice": null,
+   "refPrice": 26.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26259493/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "鳟鱼",
+    "p": 20,
+    "f": 3.5,
+    "c": 0,
+    "kcal": 112,
+    "pPct": 72,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26284613,
+   "store": "Kaufland",
+   "name": "Erdbeeren",
+   "brand": "",
+   "desc": "Griech./ägypt. Erdbeeren Kl. I je 400-g-Schale",
+   "price": 3.99,
+   "oldPrice": null,
+   "refPrice": 9.97,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26284613/images/default/0/medium.jpg",
+   "cats": [
+    "莓果"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "草莓",
+    "kcal": 32,
+    "sugar": 4.9,
+    "fiber": 2.0,
+    "vitc": 59,
+    "score": 10,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26284363,
+   "store": "Kaufland",
+   "name": "Fischstäbchen",
+   "brand": "Frosta",
+   "desc": "HINWEIS: MIT KAUFLAND CARD XTRA 2.99, aus Alaska-Seelachs, versch. Sorten, tiefgefroren je 10 - 15 St. = 390 - 450-g-Packg.",
+   "price": 3.49,
+   "oldPrice": null,
+   "refPrice": 7.76,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26284363/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "裹粉鱼 / 炸鱼柳",
+    "p": 12,
+    "f": 9,
+    "c": 18,
+    "kcal": 201,
+    "pPct": 24,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26268628,
+   "store": "Kaufland",
+   "name": "Gold Edition Lachscarpaccio",
+   "brand": "Kaufland",
+   "desc": "mit gehobeltem Parmigiano Reggiano DOP und Vinaigrette, gekühlt je 125-g-Packg.",
+   "price": 3.99,
+   "oldPrice": null,
+   "refPrice": 31.92,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26268628/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26264578,
+   "store": "Kaufland",
+   "name": "High Protein Fertiggericht",
+   "brand": "Frosta",
+   "desc": "oder À la Carte Fertiggericht, versch. Sorten, tiefgefroren je 450 - 500-g-Beutel",
+   "price": 4.49,
+   "oldPrice": null,
+   "refPrice": 8.98,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26264578/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "高蛋白食品（一般）",
+    "p": 15,
+    "f": 5,
+    "c": 10,
+    "kcal": 145,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26277318,
+   "store": "Kaufland",
+   "name": "High Protein-Pudding",
+   "brand": "Dr. Oetker",
+   "desc": "oder Milchreis, versch. Sorten, oder Porridge, gekühlt je 400-g-Becher",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 4.97,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26277318/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "高蛋白布丁",
+    "p": 10,
+    "f": 1.5,
+    "c": 6,
+    "kcal": 78,
+    "pPct": 52,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26285103,
+   "store": "Kaufland",
+   "name": "Himbeeren",
+   "brand": "Driscoll's",
+   "desc": "Portug./marokk. Himbeeren Kl. I je 125-g-Schale",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 15.92,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26285103/images/default/0/medium.jpg",
+   "cats": [
+    "莓果"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "覆盆子",
+    "kcal": 52,
+    "sugar": 4.4,
+    "fiber": 6.5,
+    "vitc": 26,
+    "score": 8,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26268808,
+   "store": "Kaufland",
+   "name": "Hähnchen-Schenkel",
+   "brand": "K-Purland",
+   "desc": "mit Rückenstück, HKL A, gekühlt je 1,1-kg-Packg.",
+   "price": 3.99,
+   "oldPrice": null,
+   "refPrice": 3.63,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26268808/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡腿（带皮）",
+    "p": 18,
+    "f": 11,
+    "c": 0,
+    "kcal": 171,
+    "pPct": 42,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26276988,
+   "store": "Kaufland",
+   "name": "Kabeljauloin",
+   "brand": "",
+   "desc": "praktisch grätenfrei, ohne Haut je 100 g",
+   "price": 2.99,
+   "oldPrice": null,
+   "refPrice": 29.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26276988/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "白肉鱼（鳕鱼等）",
+    "p": 18,
+    "f": 1,
+    "c": 0,
+    "kcal": 81,
+    "pPct": 89,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26259563,
+   "store": "Kaufland",
+   "name": "Kabeljauloins",
+   "brand": "",
+   "desc": "praktisch grätenfrei, ohne Haut je 100 g",
+   "price": 2.99,
+   "oldPrice": null,
+   "refPrice": 29.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26259563/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "白肉鱼（鳕鱼等）",
+    "p": 18,
+    "f": 1,
+    "c": 0,
+    "kcal": 81,
+    "pPct": 89,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26283788,
+   "store": "Kaufland",
+   "name": "Lammkeule",
+   "brand": "K-Favourites",
+   "desc": "mit Knochen mit Knochen, gekühlt je kg",
+   "price": 12.99,
+   "oldPrice": null,
+   "refPrice": 12.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26283788/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "羊腿",
+    "p": 19,
+    "f": 10,
+    "c": 0,
+    "kcal": 166,
+    "pPct": 46,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26283678,
+   "store": "Kaufland",
+   "name": "Lammkeule",
+   "brand": "Weida",
+   "desc": "zart und saftig, mit Röhrenknochen, tiefgefroren ca. 1,25 - 1,8-kg-Stück je kg",
+   "price": 12.99,
+   "oldPrice": null,
+   "refPrice": 10.39,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26283678/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "羊腿",
+    "p": 19,
+    "f": 10,
+    "c": 0,
+    "kcal": 166,
+    "pPct": 46,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26259658,
+   "store": "Kaufland",
+   "name": "Lammlachse",
+   "brand": "",
+   "desc": "zart, ideal zum Kurzbraten je 100 g",
+   "price": 4.29,
+   "oldPrice": null,
+   "refPrice": 42.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26259658/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "羊里脊 / 羊背",
+    "p": 20,
+    "f": 5,
+    "c": 0,
+    "kcal": 125,
+    "pPct": 64,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26268838,
+   "store": "Kaufland",
+   "name": "Norwegisches Lachsfilet",
+   "brand": "",
+   "desc": "mit Haut als ganze Seite, praktisch grätenfrei, mit Haut, aufgetaut, gekühlt je kg",
+   "price": 13.29,
+   "oldPrice": null,
+   "refPrice": 13.29,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26268838/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26284633,
+   "store": "Kaufland",
+   "name": "Orangen Riesen XXL",
+   "brand": "",
+   "desc": "Span. Sorte laut Auszeichnung, Kl. I je 4-kg-Netz",
+   "price": 5.99,
+   "oldPrice": null,
+   "refPrice": 1.5,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26284633/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橙子",
+    "kcal": 47,
+    "sugar": 9.4,
+    "fiber": 2.2,
+    "vitc": 53,
+    "score": 8,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26268528,
+   "store": "Kaufland",
+   "name": "Pazifische Felsenaustern",
+   "brand": "",
+   "desc": "aus niederl. Aquakultur, inkl. Austernmesser, gekühlt je 6-St.-Packg.",
+   "price": 5.99,
+   "oldPrice": null,
+   "refPrice": 1.0,
+   "unit": "Stk",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26268528/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "鱼（一般）",
+    "p": 18,
+    "f": 5,
+    "c": 0,
+    "kcal": 117,
+    "pPct": 62,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26285048,
+   "store": "Kaufland",
+   "name": "Pizza Margherita",
+   "brand": "Kaufland Bäckerei",
+   "desc": "Pizzasnack mit Edamer je Stück",
+   "price": 0.79,
+   "oldPrice": null,
+   "refPrice": 0.79,
+   "unit": "Stk",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26285048/images/default/0/medium.jpg",
+   "cats": [
+    "披萨"
+   ],
+   "nut": {
+    "label": "玛格丽特披萨",
+    "p": 10,
+    "f": 9,
+    "c": 30,
+    "kcal": 241,
+    "pPct": 17,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26275578,
+   "store": "Kaufland",
+   "name": "Plant Protein Pudding vegan",
+   "brand": "Alpro",
+   "desc": "Dunkle-Schokolade-Geschmack, auf Sojabasis, gekühlt je 200-g-Becher",
+   "price": 1.19,
+   "oldPrice": null,
+   "refPrice": 5.95,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26275578/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "高蛋白布丁",
+    "p": 10,
+    "f": 1.5,
+    "c": 6,
+    "kcal": 78,
+    "pPct": 52,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26283898,
+   "store": "Kaufland",
+   "name": "Rinderschmorbraten",
+   "brand": "K-Purland",
+   "desc": "aus der Keule vom Jungbullen vom Jungbullen, aus der Keule, gekühlt je kg",
+   "price": 13.99,
+   "oldPrice": null,
+   "refPrice": 13.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26283898/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "后腿瘦肉（炖 / 卷 / 丁）",
+    "p": 21,
+    "f": 4,
+    "c": 0,
+    "kcal": 120,
+    "pPct": 70,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26259678,
+   "store": "Kaufland",
+   "name": "Rindertafelspitz",
+   "brand": "K-Wertschätze",
+   "desc": "vom Jungbullen zum Kochen und Schmoren, garantiert gereift, je 100 g",
+   "price": 1.69,
+   "oldPrice": null,
+   "refPrice": 16.9,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26259678/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉（一般）",
+    "p": 20,
+    "f": 10,
+    "c": 0,
+    "kcal": 170,
+    "pPct": 47,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26274353,
+   "store": "Kaufland",
+   "name": "Steinofen-Pizza",
+   "brand": "Original Wagner",
+   "desc": "HINWEIS: MIT KAUFLAND CARD XTRA 1.49, oder -Flammkuchen versch. Sorten, tiefgefroren je 300 - 360-g-Packg.",
+   "price": 1.69,
+   "oldPrice": null,
+   "refPrice": 4.69,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26274353/images/default/0/medium.jpg",
+   "cats": [
+    "披萨"
+   ],
+   "nut": {
+    "label": "冷冻披萨（一般）",
+    "p": 10,
+    "f": 11,
+    "c": 28,
+    "kcal": 251,
+    "pPct": 16,
+    "grade": "E"
+   }
+  },
+  {
+   "id": 26284448,
+   "store": "Kaufland",
+   "name": "Stremellachs",
+   "brand": "K-Classic",
+   "desc": "versch. Sorten, gekühlt je 125-g-Packg.",
+   "price": 2.79,
+   "oldPrice": null,
+   "refPrice": 22.32,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26284448/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "三文鱼（养殖）",
+    "p": 20,
+    "f": 13,
+    "c": 0,
+    "kcal": 197,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26268118,
+   "store": "Kaufland",
+   "name": "Wertschätze Rinderhackfleisch",
+   "brand": "K-Purland",
+   "desc": "zum Braten, ideal für Burger, gekühlt je 500-g-Packg.",
+   "price": 4.59,
+   "oldPrice": null,
+   "refPrice": 9.18,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26268118/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "牛肉馅",
+    "p": 20,
+    "f": 15,
+    "c": 0,
+    "kcal": 215,
+    "pPct": 37,
+    "grade": "C"
+   }
+  },
+  {
+   "id": 26268793,
+   "store": "Kaufland",
+   "name": "XXL Hähnchenbrustfilet-Teilstücke",
+   "brand": "K-Purland",
+   "desc": "natur, gekühlt je 1-kg-Großpackg.",
+   "price": 7.99,
+   "oldPrice": null,
+   "refPrice": 7.99,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26268793/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26284208,
+   "store": "Kaufland",
+   "name": "Zanderfilets",
+   "brand": "Odin Seafoods",
+   "desc": "mit Haut, einzeln entnehmbar, 3 - 5 Stück, tiefgefroren je 450-g-Packg.",
+   "price": 4.99,
+   "oldPrice": null,
+   "refPrice": 11.09,
+   "unit": "kg",
+   "from": "2026-12-20T23:00:00Z",
+   "to": "2026-12-24T13:00:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26284208/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "白肉鱼（鳕鱼等）",
+    "p": 18,
+    "f": 1,
+    "c": 0,
+    "kcal": 81,
+    "pPct": 89,
+    "grade": "A"
+   }
+  },
+  {
    "id": 26166893,
    "store": "Lidl",
    "name": "Air Fryer Pizza",
@@ -2084,6 +2928,33 @@
     "vitc": 14,
     "score": 9,
     "grade": "B"
+   }
+  },
+  {
+   "id": 26287478,
+   "store": "Lidl",
+   "name": "Deluxe Medaillons Salzwiesenlamm",
+   "brand": "Sansibar",
+   "desc": "Aus der Keule. Mariniert. Ca. 225 g kg",
+   "price": 4.49,
+   "oldPrice": null,
+   "refPrice": 19.96,
+   "unit": "kg",
+   "from": "2026-12-29T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26287478/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "羊肉（一般）",
+    "p": 18,
+    "f": 15,
+    "c": 0,
+    "kcal": 207,
+    "pPct": 35,
+    "grade": "C"
    }
   },
   {
@@ -2251,6 +3122,33 @@
    }
   },
   {
+   "id": 26287763,
+   "store": "Lidl",
+   "name": "Hering Zarte Filets",
+   "brand": "Appel",
+   "desc": "Versch. Sorten. Je 200 g",
+   "price": 1.11,
+   "oldPrice": null,
+   "refPrice": 5.55,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26287763/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "鲭鱼 / 鲱鱼",
+    "p": 18,
+    "f": 15,
+    "c": 0,
+    "kcal": 207,
+    "pPct": 35,
+    "grade": "C"
+   }
+  },
+  {
    "id": 26279168,
    "store": "Lidl",
    "name": "Himbeeren",
@@ -2357,6 +3255,33 @@
     "kcal": 171,
     "pPct": 42,
     "grade": "C"
+   }
+  },
+  {
+   "id": 26287683,
+   "store": "Lidl",
+   "name": "Hähnchen-Raclette",
+   "brand": "Metzgerfrisch",
+   "desc": "Gekühlt. Je 800 g",
+   "price": 7.49,
+   "oldPrice": null,
+   "refPrice": 9.36,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26287683/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡肉（一般）",
+    "p": 19,
+    "f": 10,
+    "c": 0,
+    "kcal": 166,
+    "pPct": 46,
+    "grade": "B"
    }
   },
   {
@@ -2660,6 +3585,33 @@
    }
   },
   {
+   "id": 26287048,
+   "store": "Lidl",
+   "name": "Pizzatasche XXL",
+   "brand": "Trattoria Alfredo",
+   "desc": "Versch. Sorten. Tiefgefroren. Je 4x 120 g",
+   "price": 3.99,
+   "oldPrice": null,
+   "refPrice": 8.31,
+   "unit": "kg",
+   "from": "2026-12-27T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26287048/images/default/0/medium.jpg",
+   "cats": [
+    "披萨"
+   ],
+   "nut": {
+    "label": "冷冻披萨（一般）",
+    "p": 10,
+    "f": 11,
+    "c": 28,
+    "kcal": 251,
+    "pPct": 16,
+    "grade": "E"
+   }
+  },
+  {
    "id": 26276543,
    "store": "Lidl",
    "name": "Rinderhackfleisch",
@@ -2684,6 +3636,33 @@
     "kcal": 215,
     "pPct": 37,
     "grade": "C"
+   }
+  },
+  {
+   "id": 26287508,
+   "store": "Lidl",
+   "name": "Rinderrouladen XXL",
+   "brand": "Metzgerfrisch",
+   "desc": "Küchenfertig. Aus der Keule. Je 1 kg",
+   "price": 14.99,
+   "oldPrice": null,
+   "refPrice": 14.99,
+   "unit": "kg",
+   "from": "2026-12-29T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26287508/images/default/0/medium.jpg",
+   "cats": [
+    "牛肉"
+   ],
+   "nut": {
+    "label": "后腿瘦肉（炖 / 卷 / 丁）",
+    "p": 21,
+    "f": 4,
+    "c": 0,
+    "kcal": 120,
+    "pPct": 70,
+    "grade": "A"
    }
   },
   {
@@ -2792,6 +3771,33 @@
     "kcal": 251,
     "pPct": 16,
     "grade": "E"
+   }
+  },
+  {
+   "id": 26287388,
+   "store": "Lidl",
+   "name": "Thunfisch Filetportionen",
+   "brand": "Fischerstolz",
+   "desc": "MSC Je 200 g",
+   "price": 4.49,
+   "oldPrice": null,
+   "refPrice": 22.45,
+   "unit": "kg",
+   "from": "2026-12-29T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26287388/images/default/0/medium.jpg",
+   "cats": [
+    "鱼肉"
+   ],
+   "nut": {
+    "label": "金枪鱼",
+    "p": 23,
+    "f": 1,
+    "c": 0,
+    "kcal": 101,
+    "pPct": 91,
+    "grade": "A"
    }
   },
   {
