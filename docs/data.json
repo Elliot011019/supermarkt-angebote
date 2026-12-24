@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T03:02:38+00:00",
+ "generated": "2026-12-24T03:00:05+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -368,6 +368,60 @@
    }
   },
   {
+   "id": 26323718,
+   "store": "ALDI SÜD",
+   "name": "Halbes-Hähnchen",
+   "brand": "Meine Metzgerei",
+   "desc": "Gewürzt; 750-g-Packung",
+   "price": 3.79,
+   "oldPrice": 4.89,
+   "refPrice": 5.05,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26323718/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡肉（一般）",
+    "p": 19,
+    "f": 10,
+    "c": 0,
+    "kcal": 166,
+    "pPct": 46,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26323778,
+   "store": "ALDI SÜD",
+   "name": "High Protein Fertiggericht",
+   "brand": "Frosta",
+   "desc": "Versch. Sorten; je 500-g-Packung",
+   "price": 4.49,
+   "oldPrice": 5.99,
+   "refPrice": 8.98,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26323778/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "高蛋白食品（一般）",
+    "p": 15,
+    "f": 5,
+    "c": 10,
+    "kcal": 145,
+    "pPct": 41,
+    "grade": "C"
+   }
+  },
+  {
    "id": 26273453,
    "store": "ALDI SÜD",
    "name": "High Protein Iced Matcha",
@@ -420,6 +474,61 @@
     "kcal": 251,
     "pPct": 16,
     "grade": "E"
+   }
+  },
+  {
+   "id": 26325033,
+   "store": "ALDI SÜD",
+   "name": "High Protein Skyr",
+   "brand": "Ehrmann",
+   "desc": "Versch. Sorten; je 150-g-Becher",
+   "price": 0.69,
+   "oldPrice": null,
+   "refPrice": 4.6,
+   "unit": "kg",
+   "from": "2027-01-07T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26325033/images/default/0/medium.jpg",
+   "cats": [
+    "Skyr",
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "风味高蛋白 Skyr",
+    "p": 10,
+    "f": 0.3,
+    "c": 6,
+    "kcal": 67,
+    "pPct": 60,
+    "grade": "A"
+   }
+  },
+  {
+   "id": 26324938,
+   "store": "ALDI SÜD",
+   "name": "High Protein-Pudding",
+   "brand": "Dr. Oetker",
+   "desc": "oder -Milchreis Versch. Sorten; je 400-g-Becher",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 4.97,
+   "unit": "kg",
+   "from": "2027-01-07T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26324938/images/default/0/medium.jpg",
+   "cats": [
+    "高蛋白"
+   ],
+   "nut": {
+    "label": "高蛋白布丁",
+    "p": 10,
+    "f": 1.5,
+    "c": 6,
+    "kcal": 78,
+    "pPct": 52,
+    "grade": "B"
    }
   },
   {
@@ -585,6 +694,33 @@
    }
   },
   {
+   "id": 26323703,
+   "store": "ALDI SÜD",
+   "name": "Hähnchen-Schenkel",
+   "brand": "Meine Metzgerei",
+   "desc": "mit Rückenstück 1,1-kg-Packung",
+   "price": 3.99,
+   "oldPrice": 5.29,
+   "refPrice": 3.63,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26323703/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡腿（带皮）",
+    "p": 18,
+    "f": 11,
+    "c": 0,
+    "kcal": 171,
+    "pPct": 42,
+    "grade": "C"
+   }
+  },
+  {
    "id": 26272053,
    "store": "ALDI SÜD",
    "name": "Hähnchen-Schnitten Cordon-Bleu-Art",
@@ -609,6 +745,33 @@
     "kcal": 220,
     "pPct": 25,
     "grade": "E"
+   }
+  },
+  {
+   "id": 26323743,
+   "store": "ALDI SÜD",
+   "name": "Hähnchenbrustfilet-Teilstücke XXL",
+   "brand": "Meine Metzgerei",
+   "desc": "1-kg-Packung",
+   "price": 8.19,
+   "oldPrice": 9.99,
+   "refPrice": 8.19,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26323743/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
    }
   },
   {
@@ -830,14 +993,68 @@
    }
   },
   {
+   "id": 26323673,
+   "store": "ALDI SÜD",
+   "name": "Marinierte Lamm-Medaillons",
+   "brand": "Meine Metzgerei",
+   "desc": "In Kräutermarinade; versch. Gewichte, z. B. 249 g",
+   "price": 4.99,
+   "oldPrice": 6.47,
+   "refPrice": 20.04,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26323673/images/default/0/medium.jpg",
+   "cats": [
+    "羊肉"
+   ],
+   "nut": {
+    "label": "腌制羊里脊",
+    "p": 19,
+    "f": 10,
+    "c": 1,
+    "kcal": 170,
+    "pPct": 45,
+    "grade": "B"
+   }
+  },
+  {
+   "id": 26324263,
+   "store": "ALDI SÜD",
+   "name": "Mini-Hähnchenbrust-Filetstücke",
+   "brand": "Güldenhof",
+   "desc": "Versch. Sorten; je 150-g-Packung",
+   "price": 1.75,
+   "oldPrice": 1.99,
+   "refPrice": 11.67,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26324263/images/default/0/medium.jpg",
+   "cats": [
+    "鸡肉"
+   ],
+   "nut": {
+    "label": "鸡胸肉",
+    "p": 23,
+    "f": 1.5,
+    "c": 0,
+    "kcal": 106,
+    "pPct": 87,
+    "grade": "A"
+   }
+  },
+  {
    "id": 26323283,
    "store": "ALDI SÜD",
    "name": "Orangen",
    "brand": "",
    "desc": "Ursprung: Spanien; Klasse: I; 2-kg-Netz",
-   "price": 2.49,
+   "price": 1.88,
    "oldPrice": null,
-   "refPrice": 1.25,
+   "refPrice": 0.94,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
    "to": "2027-01-02T22:59:59Z",
@@ -1072,6 +1289,33 @@
     "kcal": 215,
     "pPct": 37,
     "grade": "C"
+   }
+  },
+  {
+   "id": 26324763,
+   "store": "ALDI SÜD",
+   "name": "Skyr",
+   "brand": "Weihenstephan",
+   "desc": "450-g-Becher",
+   "price": 1.29,
+   "oldPrice": null,
+   "refPrice": 2.87,
+   "unit": "kg",
+   "from": "2027-01-07T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26324763/images/default/0/medium.jpg",
+   "cats": [
+    "Skyr"
+   ],
+   "nut": {
+    "label": "原味 Skyr",
+    "p": 11,
+    "f": 0.2,
+    "c": 4,
+    "kcal": 62,
+    "pPct": 71,
+    "grade": "A"
    }
   },
   {
@@ -1762,19 +2006,19 @@
    }
   },
   {
-   "id": 26198158,
+   "id": 26159428,
    "store": "EDEKA",
    "name": "Pizza",
    "brand": "Gustavo Gusto",
-   "desc": "HINWEIS: MIT EDEKA APP 3.33 € gefroren je 410-480g Packung",
+   "desc": "HINWEIS: MIT EDEKA APP 3.33 € gefroren  je 410-480g Packung",
    "price": 3.69,
    "oldPrice": 4.99,
-   "refPrice": 9.0,
+   "refPrice": 7.69,
    "unit": "kg",
    "from": "2026-12-20T23:00:00Z",
    "to": "2026-12-24T22:59:59Z",
    "loyalty": true,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26198158/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26159428/images/default/0/medium.jpg",
    "cats": [
     "披萨"
    ],
