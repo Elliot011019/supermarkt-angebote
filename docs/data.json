@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:12:57+00:00",
+ "generated": "2026-12-31T03:20:22+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -1819,7 +1819,7 @@
    "desc": "Frucht-Quark oder Drink +0.25 Pfand  je 250-500g Becher/Flasche",
    "price": 1.49,
    "oldPrice": null,
-   "refPrice": 5.96,
+   "refPrice": 3.72,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
    "to": "2027-01-02T22:59:59Z",
@@ -1930,7 +1930,7 @@
    "refPrice": 1.99,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26339858/images/default/0/medium.jpg",
    "cats": [
@@ -1958,7 +1958,7 @@
    "refPrice": 19.92,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26332608/images/default/0/medium.jpg",
    "cats": [
@@ -1976,33 +1976,6 @@
    }
   },
   {
-   "id": 26343388,
-   "store": "Kaufland",
-   "name": "Bunte Eier",
-   "brand": "",
-   "desc": "gekocht, aus Bodenhaltung, Gr. M je 10-St.-Packg.",
-   "price": 2.99,
-   "oldPrice": null,
-   "refPrice": 0.3,
-   "unit": "Stk",
-   "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26343388/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "鸡蛋",
-    "p": 12.6,
-    "f": 9.5,
-    "c": 0.7,
-    "kcal": 139,
-    "pPct": 36,
-    "grade": "C"
-   }
-  },
-  {
    "id": 26337198,
    "store": "Kaufland",
    "name": "Clementinen",
@@ -2013,7 +1986,7 @@
    "refPrice": 1.79,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26337198/images/default/0/medium.jpg",
    "cats": [
@@ -2085,33 +2058,6 @@
    }
   },
   {
-   "id": 26335508,
-   "store": "Kaufland",
-   "name": "Designer Protein Bar",
-   "brand": "ESN",
-   "desc": "versch. Sorten je 45-g-Riegel",
-   "price": 2.45,
-   "oldPrice": null,
-   "refPrice": 54.44,
-   "unit": "kg",
-   "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26335508/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "蛋白棒",
-    "p": 33,
-    "f": 14,
-    "c": 33,
-    "kcal": 390,
-    "pPct": 34,
-    "grade": "C"
-   }
-  },
-  {
    "id": 26333433,
    "store": "Kaufland",
    "name": "Designer Whey Protein",
@@ -2149,7 +2095,7 @@
    "refPrice": 4.27,
    "unit": "Stk",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26338698/images/default/0/medium.jpg",
    "cats": [
@@ -2176,7 +2122,7 @@
    "refPrice": 2.23,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26339933/images/default/0/medium.jpg",
    "cats": [
@@ -2204,7 +2150,7 @@
    "refPrice": 9.96,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26339853/images/default/0/medium.jpg",
    "cats": [
@@ -2259,7 +2205,7 @@
    "refPrice": 5.56,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26328608/images/default/0/medium.jpg",
    "cats": [
@@ -2274,6 +2220,34 @@
     "vitc": 8.7,
     "score": 3,
     "grade": "D"
+   }
+  },
+  {
+   "id": 26415288,
+   "store": "Kaufland",
+   "name": "Gurke",
+   "brand": "",
+   "desc": "Niederl./span. lose Kl. I je Stück",
+   "price": 0.59,
+   "oldPrice": null,
+   "refPrice": 0.59,
+   "unit": "Stk",
+   "from": "2027-01-01T23:00:00Z",
+   "to": "2027-01-02T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26415288/images/default/0/medium.jpg",
+   "cats": [
+    "蔬菜"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "黄瓜",
+    "kcal": 15,
+    "sugar": 1.7,
+    "fiber": 0.5,
+    "vitc": 2.8,
+    "score": 7,
+    "grade": "B"
    }
   },
   {
@@ -2331,7 +2305,7 @@
    }
   },
   {
-   "id": 26343158,
+   "id": 26415263,
    "store": "Kaufland",
    "name": "High Protein Pudding",
    "brand": "Ehrmann",
@@ -2343,7 +2317,7 @@
    "from": "2027-01-01T23:00:00Z",
    "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26343158/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26415263/images/default/0/medium.jpg",
    "cats": [
     "高蛋白"
    ],
@@ -2368,7 +2342,7 @@
    "refPrice": 14.95,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26332613/images/default/0/medium.jpg",
    "cats": [
@@ -2423,7 +2397,7 @@
    "refPrice": 4.49,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26328643/images/default/0/medium.jpg",
    "cats": [
@@ -2440,7 +2414,7 @@
    }
   },
   {
-   "id": 26343153,
+   "id": 26415258,
    "store": "Kaufland",
    "name": "Hähnchen-Innenfilets XXL",
    "brand": "Food Fox",
@@ -2452,7 +2426,7 @@
    "from": "2027-01-01T23:00:00Z",
    "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26343153/images/default/0/medium.jpg",
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26415258/images/default/0/medium.jpg",
    "cats": [
     "鸡肉"
    ],
@@ -2477,7 +2451,7 @@
    "refPrice": 7.9,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26327633/images/default/0/medium.jpg",
    "cats": [
@@ -2504,7 +2478,7 @@
    "refPrice": 9.47,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26337973/images/default/0/medium.jpg",
    "cats": [
@@ -2521,33 +2495,6 @@
    }
   },
   {
-   "id": 26339348,
-   "store": "Kaufland",
-   "name": "Hähnchenschnitzel",
-   "brand": "K-Classic",
-   "desc": "flüssig gewürzt, paniert, gebraten, gekühlt je 3 St. = 300-g-Packg.",
-   "price": 2.99,
-   "oldPrice": null,
-   "refPrice": 9.97,
-   "unit": "kg",
-   "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26339348/images/default/0/medium.jpg",
-   "cats": [
-    "鸡肉"
-   ],
-   "nut": {
-    "label": "裹粉鸡排 / 炸鸡块",
-    "p": 14,
-    "f": 12,
-    "c": 14,
-    "kcal": 220,
-    "pPct": 25,
-    "grade": "E"
-   }
-  },
-  {
    "id": 26332648,
    "store": "Kaufland",
    "name": "Kulturheidelbeeren",
@@ -2558,7 +2505,7 @@
    "refPrice": 13.3,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26332648/images/default/0/medium.jpg",
    "cats": [
@@ -2586,7 +2533,7 @@
    "refPrice": 22.9,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26331753/images/default/0/medium.jpg",
    "cats": [
@@ -2613,7 +2560,7 @@
    "refPrice": 15.98,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26328663/images/default/0/medium.jpg",
    "cats": [
@@ -2667,7 +2614,7 @@
    "refPrice": 4.29,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26339993/images/default/0/medium.jpg",
    "cats": [
@@ -2695,7 +2642,7 @@
    "refPrice": 29.9,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26336443/images/default/0/medium.jpg",
    "cats": [
@@ -2722,7 +2669,7 @@
    "refPrice": 3.32,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26337278/images/default/0/medium.jpg",
    "cats": [
@@ -2737,61 +2684,6 @@
     "vitc": 2.8,
     "score": 7,
     "grade": "B"
-   }
-  },
-  {
-   "id": 26347183,
-   "store": "Kaufland",
-   "name": "Peperoni",
-   "brand": "K-Classic",
-   "desc": "mild je 370-ml-Glas",
-   "price": 1.39,
-   "oldPrice": null,
-   "refPrice": 3.76,
-   "unit": "l",
-   "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26347183/images/default/0/medium.jpg",
-   "cats": [
-    "蔬菜"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "辣椒",
-    "kcal": 40,
-    "sugar": 5.1,
-    "fiber": 1.5,
-    "vitc": 144,
-    "score": 8,
-    "grade": "B"
-   }
-  },
-  {
-   "id": 26335383,
-   "store": "Kaufland",
-   "name": "Protein Satisbites Riegel",
-   "brand": "More Nutrition",
-   "desc": "versch. Sorten, z. B. White Choc Strawberry je 50-g-Packg.",
-   "price": 2.85,
-   "oldPrice": null,
-   "refPrice": 57.0,
-   "unit": "kg",
-   "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26335383/images/default/0/medium.jpg",
-   "cats": [
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "蛋白棒",
-    "p": 33,
-    "f": 14,
-    "c": 33,
-    "kcal": 390,
-    "pPct": 34,
-    "grade": "C"
    }
   },
   {
@@ -2832,7 +2724,7 @@
    "refPrice": 6.76,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26339403/images/default/0/medium.jpg",
    "cats": [
@@ -2849,34 +2741,6 @@
    }
   },
   {
-   "id": 26337008,
-   "store": "Kaufland",
-   "name": "Rinder-Hackfleisch Natürlich High Protein",
-   "brand": "K-Purland",
-   "desc": "zum Braten, fettreduziert, gekühlt je 400-g-Packg.",
-   "price": 5.79,
-   "oldPrice": null,
-   "refPrice": 14.47,
-   "unit": "kg",
-   "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26337008/images/default/0/medium.jpg",
-   "cats": [
-    "牛肉",
-    "高蛋白"
-   ],
-   "nut": {
-    "label": "牛肉馅",
-    "p": 20,
-    "f": 15,
-    "c": 0,
-    "kcal": 215,
-    "pPct": 37,
-    "grade": "C"
-   }
-  },
-  {
    "id": 26332518,
    "store": "Kaufland",
    "name": "Rinderbraten Hals",
@@ -2887,7 +2751,7 @@
    "refPrice": 12.99,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26332518/images/default/0/medium.jpg",
    "cats": [
@@ -2914,7 +2778,7 @@
    "refPrice": 11.9,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26327623/images/default/0/medium.jpg",
    "cats": [
@@ -2995,7 +2859,7 @@
    "refPrice": 6.48,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26343048/images/default/0/medium.jpg",
    "cats": [
@@ -3022,7 +2886,7 @@
    "refPrice": 9.99,
    "unit": "kg",
    "from": "2026-12-27T23:00:00Z",
-   "to": "2027-01-02T18:00:59Z",
+   "to": "2027-01-02T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26328653/images/default/0/medium.jpg",
    "cats": [
