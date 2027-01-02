@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T03:28:55+00:00",
+ "generated": "2027-01-02T03:02:46+00:00",
  "zip": "80995",
  "stores": [
   "Lidl",
@@ -700,7 +700,7 @@
    "oldPrice": null,
    "refPrice": 7.72,
    "unit": "kg",
-   "from": "2027-01-17T23:00:00Z",
+   "from": "2027-01-21T23:00:00Z",
    "to": "2027-01-23T22:59:59Z",
    "loyalty": false,
    "img": "https://mg2de.b-cdn.net/api/v1/offers/26407298/images/default/0/medium.jpg",
@@ -3447,34 +3447,6 @@
    }
   },
   {
-   "id": 26351118,
-   "store": "Lidl",
-   "name": "Heidelbeeren",
-   "brand": "",
-   "desc": "Ursprung: Peru/ Südarfika/Chile Klasse I Je 400 g",
-   "price": 5.99,
-   "oldPrice": null,
-   "refPrice": 14.97,
-   "unit": "kg",
-   "from": "2027-01-03T23:00:00Z",
-   "to": "2027-01-09T22:59:59Z",
-   "loyalty": false,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26351118/images/default/0/medium.jpg",
-   "cats": [
-    "莓果"
-   ],
-   "nut": {
-    "scale": "produce",
-    "label": "蓝莓",
-    "kcal": 57,
-    "sugar": 10,
-    "fiber": 2.4,
-    "vitc": 9.7,
-    "score": 5,
-    "grade": "C"
-   }
-  },
-  {
    "id": 26287763,
    "store": "Lidl",
    "name": "Hering Zarte Filets",
@@ -3745,6 +3717,34 @@
    }
   },
   {
+   "id": 26428163,
+   "store": "Lidl",
+   "name": "Mandarinen",
+   "brand": "",
+   "desc": "mit Blatt Ursprung: Spanien Klasse I Je 750 g",
+   "price": 1.99,
+   "oldPrice": null,
+   "refPrice": 2.65,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26428163/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橘子 / 克莱门氏小柑橘",
+    "kcal": 47,
+    "sugar": 9.2,
+    "fiber": 1.7,
+    "vitc": 49,
+    "score": 6,
+    "grade": "C"
+   }
+  },
+  {
    "id": 26276478,
    "store": "Lidl",
    "name": "Norwegisches Lachsfilet",
@@ -3769,6 +3769,34 @@
     "kcal": 197,
     "pPct": 41,
     "grade": "C"
+   }
+  },
+  {
+   "id": 26427988,
+   "store": "Lidl",
+   "name": "Orangen",
+   "brand": "",
+   "desc": "Ursprung: Spanien/ Italien/Griechenland Klasse I Je 2 kg",
+   "price": 1.88,
+   "oldPrice": null,
+   "refPrice": 0.94,
+   "unit": "kg",
+   "from": "2027-01-03T23:00:00Z",
+   "to": "2027-01-09T22:59:59Z",
+   "loyalty": false,
+   "img": "https://mg2de.b-cdn.net/api/v1/offers/26427988/images/default/0/medium.jpg",
+   "cats": [
+    "橘子"
+   ],
+   "nut": {
+    "scale": "produce",
+    "label": "橙子",
+    "kcal": 47,
+    "sugar": 9.4,
+    "fiber": 2.2,
+    "vitc": 53,
+    "score": 8,
+    "grade": "B"
    }
   },
   {
@@ -4066,33 +4094,6 @@
     "kcal": 101,
     "pPct": 91,
     "grade": "A"
-   }
-  },
-  {
-   "id": 26346463,
-   "store": "Lidl",
-   "name": "Vegane Holzofenpizza",
-   "brand": "Vemondo",
-   "desc": "HINWEIS: MIT LIDL PLUS APP  Versch. Sorten. Tiefgefroren. Je 380/400 g",
-   "price": 1.79,
-   "oldPrice": null,
-   "refPrice": 4.47,
-   "unit": "kg",
-   "from": "2027-01-03T23:00:00Z",
-   "to": "2027-01-09T22:59:59Z",
-   "loyalty": true,
-   "img": "https://mg2de.b-cdn.net/api/v1/offers/26346463/images/default/0/medium.jpg",
-   "cats": [
-    "披萨"
-   ],
-   "nut": {
-    "label": "冷冻披萨（一般）",
-    "p": 10,
-    "f": 11,
-    "c": 28,
-    "kcal": 251,
-    "pPct": 16,
-    "grade": "E"
    }
   },
   {
